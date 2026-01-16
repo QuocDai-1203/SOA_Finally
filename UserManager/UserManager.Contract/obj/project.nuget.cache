@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "AfcA6fprGP4=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Khoa\\ASP NET\\SOA_CUOIKI\\UserManager\\UserManager.Contract\\UserManager.Contract.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Khoa\\.nuget\\packages\\bcrypt.net-next\\4.0.3\\bcrypt.net-next.4.0.3.nupkg.sha512"
+  ],
+  "logs": []
+}

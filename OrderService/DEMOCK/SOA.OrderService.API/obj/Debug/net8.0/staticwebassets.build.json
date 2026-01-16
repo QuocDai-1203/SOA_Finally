@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "+3m6v3Cr1O2fxwC/Jfwoz7+pvLyyBI7r2IdXVZANZIc=",
+  "Source": "SOA.OrderService.API",
+  "BasePath": "_content/SOA.OrderService.API",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}

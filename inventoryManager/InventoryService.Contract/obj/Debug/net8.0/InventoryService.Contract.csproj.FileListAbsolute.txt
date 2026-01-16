@@ -1,0 +1,23 @@
+D:\MonHOC\soa\inventoryManager\InventoryService.Contract\bin\Debug\net8.0\InventoryService.Contract.deps.json
+D:\MonHOC\soa\inventoryManager\InventoryService.Contract\bin\Debug\net8.0\InventoryService.Contract.dll
+D:\MonHOC\soa\inventoryManager\InventoryService.Contract\bin\Debug\net8.0\InventoryService.Contract.pdb
+D:\MonHOC\soa\inventoryManager\InventoryService.Contract\obj\Debug\net8.0\InventoryService.Contract.GeneratedMSBuildEditorConfig.editorconfig
+D:\MonHOC\soa\inventoryManager\InventoryService.Contract\obj\Debug\net8.0\InventoryService.Contract.AssemblyInfoInputs.cache
+D:\MonHOC\soa\inventoryManager\InventoryService.Contract\obj\Debug\net8.0\InventoryService.Contract.AssemblyInfo.cs
+D:\MonHOC\soa\inventoryManager\InventoryService.Contract\obj\Debug\net8.0\InventoryService.Contract.csproj.CoreCompileInputs.cache
+D:\MonHOC\soa\inventoryManager\InventoryService.Contract\obj\Debug\net8.0\InventoryService.Contract.dll
+D:\MonHOC\soa\inventoryManager\InventoryService.Contract\obj\Debug\net8.0\refint\InventoryService.Contract.dll
+D:\MonHOC\soa\inventoryManager\InventoryService.Contract\obj\Debug\net8.0\InventoryService.Contract.pdb
+D:\MonHOC\soa\inventoryManager\InventoryService.Contract\obj\Debug\net8.0\ref\InventoryService.Contract.dll
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\inventoryManager\InventoryService.Contract\bin\Debug\net8.0\InventoryService.Contract.deps.json
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\inventoryManager\InventoryService.Contract\bin\Debug\net8.0\InventoryService.Contract.dll
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\inventoryManager\InventoryService.Contract\bin\Debug\net8.0\InventoryService.Contract.pdb
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\inventoryManager\InventoryService.Contract\obj\Debug\net8.0\InventoryService.Contract.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\inventoryManager\InventoryService.Contract\obj\Debug\net8.0\InventoryService.Contract.AssemblyInfoInputs.cache
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\inventoryManager\InventoryService.Contract\obj\Debug\net8.0\InventoryService.Contract.AssemblyInfo.cs
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\inventoryManager\InventoryService.Contract\obj\Debug\net8.0\InventoryService.Contract.csproj.CoreCompileInputs.cache
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\inventoryManager\InventoryService.Contract\obj\Debug\net8.0\InventoryService.Contract.sourcelink.json
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\inventoryManager\InventoryService.Contract\obj\Debug\net8.0\InventoryService.Contract.dll
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\inventoryManager\InventoryService.Contract\obj\Debug\net8.0\refint\InventoryService.Contract.dll
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\inventoryManager\InventoryService.Contract\obj\Debug\net8.0\InventoryService.Contract.pdb
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\inventoryManager\InventoryService.Contract\obj\Debug\net8.0\ref\InventoryService.Contract.dll

@@ -1,0 +1,35 @@
+D:\MonHOC\soa\inventoryManager\InventoryService.Implement\bin\Debug\net8.0\InventoryService.Implement.deps.json
+D:\MonHOC\soa\inventoryManager\InventoryService.Implement\bin\Debug\net8.0\InventoryService.Implement.runtimeconfig.json
+D:\MonHOC\soa\inventoryManager\InventoryService.Implement\bin\Debug\net8.0\InventoryService.Implement.dll
+D:\MonHOC\soa\inventoryManager\InventoryService.Implement\bin\Debug\net8.0\InventoryService.Implement.pdb
+D:\MonHOC\soa\inventoryManager\InventoryService.Implement\bin\Debug\net8.0\InventoryService.Contract.dll
+D:\MonHOC\soa\inventoryManager\InventoryService.Implement\bin\Debug\net8.0\InventoryService.Contract.pdb
+D:\MonHOC\soa\inventoryManager\InventoryService.Implement\obj\Debug\net8.0\InventoryService.Implement.csproj.AssemblyReference.cache
+D:\MonHOC\soa\inventoryManager\InventoryService.Implement\obj\Debug\net8.0\InventoryService.Implement.GeneratedMSBuildEditorConfig.editorconfig
+D:\MonHOC\soa\inventoryManager\InventoryService.Implement\obj\Debug\net8.0\InventoryService.Implement.AssemblyInfoInputs.cache
+D:\MonHOC\soa\inventoryManager\InventoryService.Implement\obj\Debug\net8.0\InventoryService.Implement.AssemblyInfo.cs
+D:\MonHOC\soa\inventoryManager\InventoryService.Implement\obj\Debug\net8.0\InventoryService.Implement.csproj.CoreCompileInputs.cache
+D:\MonHOC\soa\inventoryManager\InventoryService.Implement\obj\Debug\net8.0\Inventor.4833A6BD.Up2Date
+D:\MonHOC\soa\inventoryManager\InventoryService.Implement\obj\Debug\net8.0\InventoryService.Implement.dll
+D:\MonHOC\soa\inventoryManager\InventoryService.Implement\obj\Debug\net8.0\refint\InventoryService.Implement.dll
+D:\MonHOC\soa\inventoryManager\InventoryService.Implement\obj\Debug\net8.0\InventoryService.Implement.pdb
+D:\MonHOC\soa\inventoryManager\InventoryService.Implement\obj\Debug\net8.0\InventoryService.Implement.genruntimeconfig.cache
+D:\MonHOC\soa\inventoryManager\InventoryService.Implement\obj\Debug\net8.0\ref\InventoryService.Implement.dll
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\inventoryManager\InventoryService.Implement\bin\Debug\net8.0\InventoryService.Implement.deps.json
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\inventoryManager\InventoryService.Implement\bin\Debug\net8.0\InventoryService.Implement.runtimeconfig.json
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\inventoryManager\InventoryService.Implement\bin\Debug\net8.0\InventoryService.Implement.dll
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\inventoryManager\InventoryService.Implement\bin\Debug\net8.0\InventoryService.Implement.pdb
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\inventoryManager\InventoryService.Implement\bin\Debug\net8.0\InventoryService.Contract.dll
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\inventoryManager\InventoryService.Implement\bin\Debug\net8.0\InventoryService.Contract.pdb
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\inventoryManager\InventoryService.Implement\obj\Debug\net8.0\InventoryService.Implement.csproj.AssemblyReference.cache
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\inventoryManager\InventoryService.Implement\obj\Debug\net8.0\InventoryService.Implement.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\inventoryManager\InventoryService.Implement\obj\Debug\net8.0\InventoryService.Implement.AssemblyInfoInputs.cache
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\inventoryManager\InventoryService.Implement\obj\Debug\net8.0\InventoryService.Implement.AssemblyInfo.cs
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\inventoryManager\InventoryService.Implement\obj\Debug\net8.0\InventoryService.Implement.csproj.CoreCompileInputs.cache
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\inventoryManager\InventoryService.Implement\obj\Debug\net8.0\InventoryService.Implement.sourcelink.json
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\inventoryManager\InventoryService.Implement\obj\Debug\net8.0\Inventor.4833A6BD.Up2Date
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\inventoryManager\InventoryService.Implement\obj\Debug\net8.0\InventoryService.Implement.dll
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\inventoryManager\InventoryService.Implement\obj\Debug\net8.0\refint\InventoryService.Implement.dll
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\inventoryManager\InventoryService.Implement\obj\Debug\net8.0\InventoryService.Implement.pdb
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\inventoryManager\InventoryService.Implement\obj\Debug\net8.0\InventoryService.Implement.genruntimeconfig.cache
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\inventoryManager\InventoryService.Implement\obj\Debug\net8.0\ref\InventoryService.Implement.dll

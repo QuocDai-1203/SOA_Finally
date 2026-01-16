@@ -1,0 +1,35 @@
+D:\Desktop\demosql2\SOA.NET\SupplierService\SOA.SupplierService.Implementation\bin\Debug\net8.0\SOA.SupplierService.Implementation.deps.json
+D:\Desktop\demosql2\SOA.NET\SupplierService\SOA.SupplierService.Implementation\bin\Debug\net8.0\SOA.SupplierService.Implementation.runtimeconfig.json
+D:\Desktop\demosql2\SOA.NET\SupplierService\SOA.SupplierService.Implementation\bin\Debug\net8.0\SOA.SupplierService.Implementation.dll
+D:\Desktop\demosql2\SOA.NET\SupplierService\SOA.SupplierService.Implementation\bin\Debug\net8.0\SOA.SupplierService.Implementation.pdb
+D:\Desktop\demosql2\SOA.NET\SupplierService\SOA.SupplierService.Implementation\bin\Debug\net8.0\SOA.SupplierService.Contracts.dll
+D:\Desktop\demosql2\SOA.NET\SupplierService\SOA.SupplierService.Implementation\bin\Debug\net8.0\SOA.SupplierService.Contracts.pdb
+D:\Desktop\demosql2\SOA.NET\SupplierService\SOA.SupplierService.Implementation\obj\Debug\net8.0\SOA.SupplierService.Implementation.csproj.AssemblyReference.cache
+D:\Desktop\demosql2\SOA.NET\SupplierService\SOA.SupplierService.Implementation\obj\Debug\net8.0\SOA.SupplierService.Implementation.GeneratedMSBuildEditorConfig.editorconfig
+D:\Desktop\demosql2\SOA.NET\SupplierService\SOA.SupplierService.Implementation\obj\Debug\net8.0\SOA.SupplierService.Implementation.AssemblyInfoInputs.cache
+D:\Desktop\demosql2\SOA.NET\SupplierService\SOA.SupplierService.Implementation\obj\Debug\net8.0\SOA.SupplierService.Implementation.AssemblyInfo.cs
+D:\Desktop\demosql2\SOA.NET\SupplierService\SOA.SupplierService.Implementation\obj\Debug\net8.0\SOA.SupplierService.Implementation.csproj.CoreCompileInputs.cache
+D:\Desktop\demosql2\SOA.NET\SupplierService\SOA.SupplierService.Implementation\obj\Debug\net8.0\SOA.Supp.BD420714.Up2Date
+D:\Desktop\demosql2\SOA.NET\SupplierService\SOA.SupplierService.Implementation\obj\Debug\net8.0\SOA.SupplierService.Implementation.dll
+D:\Desktop\demosql2\SOA.NET\SupplierService\SOA.SupplierService.Implementation\obj\Debug\net8.0\refint\SOA.SupplierService.Implementation.dll
+D:\Desktop\demosql2\SOA.NET\SupplierService\SOA.SupplierService.Implementation\obj\Debug\net8.0\SOA.SupplierService.Implementation.pdb
+D:\Desktop\demosql2\SOA.NET\SupplierService\SOA.SupplierService.Implementation\obj\Debug\net8.0\SOA.SupplierService.Implementation.genruntimeconfig.cache
+D:\Desktop\demosql2\SOA.NET\SupplierService\SOA.SupplierService.Implementation\obj\Debug\net8.0\ref\SOA.SupplierService.Implementation.dll
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\SupplierService\SupplierService\SOA.SupplierService.Implementation\bin\Debug\net8.0\SOA.SupplierService.Implementation.deps.json
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\SupplierService\SupplierService\SOA.SupplierService.Implementation\bin\Debug\net8.0\SOA.SupplierService.Implementation.runtimeconfig.json
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\SupplierService\SupplierService\SOA.SupplierService.Implementation\bin\Debug\net8.0\SOA.SupplierService.Implementation.dll
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\SupplierService\SupplierService\SOA.SupplierService.Implementation\bin\Debug\net8.0\SOA.SupplierService.Implementation.pdb
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\SupplierService\SupplierService\SOA.SupplierService.Implementation\bin\Debug\net8.0\SOA.SupplierService.Contracts.dll
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\SupplierService\SupplierService\SOA.SupplierService.Implementation\bin\Debug\net8.0\SOA.SupplierService.Contracts.pdb
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\SupplierService\SupplierService\SOA.SupplierService.Implementation\obj\Debug\net8.0\SOA.SupplierService.Implementation.csproj.AssemblyReference.cache
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\SupplierService\SupplierService\SOA.SupplierService.Implementation\obj\Debug\net8.0\SOA.SupplierService.Implementation.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\SupplierService\SupplierService\SOA.SupplierService.Implementation\obj\Debug\net8.0\SOA.SupplierService.Implementation.AssemblyInfoInputs.cache
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\SupplierService\SupplierService\SOA.SupplierService.Implementation\obj\Debug\net8.0\SOA.SupplierService.Implementation.AssemblyInfo.cs
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\SupplierService\SupplierService\SOA.SupplierService.Implementation\obj\Debug\net8.0\SOA.SupplierService.Implementation.csproj.CoreCompileInputs.cache
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\SupplierService\SupplierService\SOA.SupplierService.Implementation\obj\Debug\net8.0\SOA.SupplierService.Implementation.sourcelink.json
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\SupplierService\SupplierService\SOA.SupplierService.Implementation\obj\Debug\net8.0\SOA.Supp.BD420714.Up2Date
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\SupplierService\SupplierService\SOA.SupplierService.Implementation\obj\Debug\net8.0\SOA.SupplierService.Implementation.dll
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\SupplierService\SupplierService\SOA.SupplierService.Implementation\obj\Debug\net8.0\refint\SOA.SupplierService.Implementation.dll
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\SupplierService\SupplierService\SOA.SupplierService.Implementation\obj\Debug\net8.0\SOA.SupplierService.Implementation.pdb
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\SupplierService\SupplierService\SOA.SupplierService.Implementation\obj\Debug\net8.0\SOA.SupplierService.Implementation.genruntimeconfig.cache
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\SupplierService\SupplierService\SOA.SupplierService.Implementation\obj\Debug\net8.0\ref\SOA.SupplierService.Implementation.dll

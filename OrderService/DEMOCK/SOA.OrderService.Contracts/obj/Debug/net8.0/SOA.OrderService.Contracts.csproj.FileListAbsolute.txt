@@ -1,0 +1,23 @@
+D:\Desktop\demosql2\SOA.NET\DEMOCK\SOA.OrderService.Contracts\bin\Debug\net8.0\SOA.OrderService.Contracts.deps.json
+D:\Desktop\demosql2\SOA.NET\DEMOCK\SOA.OrderService.Contracts\bin\Debug\net8.0\SOA.OrderService.Contracts.dll
+D:\Desktop\demosql2\SOA.NET\DEMOCK\SOA.OrderService.Contracts\bin\Debug\net8.0\SOA.OrderService.Contracts.pdb
+D:\Desktop\demosql2\SOA.NET\DEMOCK\SOA.OrderService.Contracts\obj\Debug\net8.0\SOA.OrderService.Contracts.GeneratedMSBuildEditorConfig.editorconfig
+D:\Desktop\demosql2\SOA.NET\DEMOCK\SOA.OrderService.Contracts\obj\Debug\net8.0\SOA.OrderService.Contracts.AssemblyInfoInputs.cache
+D:\Desktop\demosql2\SOA.NET\DEMOCK\SOA.OrderService.Contracts\obj\Debug\net8.0\SOA.OrderService.Contracts.AssemblyInfo.cs
+D:\Desktop\demosql2\SOA.NET\DEMOCK\SOA.OrderService.Contracts\obj\Debug\net8.0\SOA.OrderService.Contracts.csproj.CoreCompileInputs.cache
+D:\Desktop\demosql2\SOA.NET\DEMOCK\SOA.OrderService.Contracts\obj\Debug\net8.0\SOA.OrderService.Contracts.dll
+D:\Desktop\demosql2\SOA.NET\DEMOCK\SOA.OrderService.Contracts\obj\Debug\net8.0\refint\SOA.OrderService.Contracts.dll
+D:\Desktop\demosql2\SOA.NET\DEMOCK\SOA.OrderService.Contracts\obj\Debug\net8.0\SOA.OrderService.Contracts.pdb
+D:\Desktop\demosql2\SOA.NET\DEMOCK\SOA.OrderService.Contracts\obj\Debug\net8.0\ref\SOA.OrderService.Contracts.dll
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\OrderService\DEMOCK\SOA.OrderService.Contracts\bin\Debug\net8.0\SOA.OrderService.Contracts.deps.json
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\OrderService\DEMOCK\SOA.OrderService.Contracts\bin\Debug\net8.0\SOA.OrderService.Contracts.dll
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\OrderService\DEMOCK\SOA.OrderService.Contracts\bin\Debug\net8.0\SOA.OrderService.Contracts.pdb
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\OrderService\DEMOCK\SOA.OrderService.Contracts\obj\Debug\net8.0\SOA.OrderService.Contracts.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\OrderService\DEMOCK\SOA.OrderService.Contracts\obj\Debug\net8.0\SOA.OrderService.Contracts.AssemblyInfoInputs.cache
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\OrderService\DEMOCK\SOA.OrderService.Contracts\obj\Debug\net8.0\SOA.OrderService.Contracts.AssemblyInfo.cs
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\OrderService\DEMOCK\SOA.OrderService.Contracts\obj\Debug\net8.0\SOA.OrderService.Contracts.csproj.CoreCompileInputs.cache
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\OrderService\DEMOCK\SOA.OrderService.Contracts\obj\Debug\net8.0\SOA.OrderService.Contracts.sourcelink.json
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\OrderService\DEMOCK\SOA.OrderService.Contracts\obj\Debug\net8.0\SOA.OrderService.Contracts.dll
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\OrderService\DEMOCK\SOA.OrderService.Contracts\obj\Debug\net8.0\refint\SOA.OrderService.Contracts.dll
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\OrderService\DEMOCK\SOA.OrderService.Contracts\obj\Debug\net8.0\SOA.OrderService.Contracts.pdb
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\OrderService\DEMOCK\SOA.OrderService.Contracts\obj\Debug\net8.0\ref\SOA.OrderService.Contracts.dll

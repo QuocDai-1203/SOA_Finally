@@ -1,0 +1,35 @@
+D:\MonHOC\soa\UserManager\UserManager.Implement\bin\Debug\net8.0\UserManager.Implement.deps.json
+D:\MonHOC\soa\UserManager\UserManager.Implement\bin\Debug\net8.0\UserManager.Implement.runtimeconfig.json
+D:\MonHOC\soa\UserManager\UserManager.Implement\bin\Debug\net8.0\UserManager.Implement.dll
+D:\MonHOC\soa\UserManager\UserManager.Implement\bin\Debug\net8.0\UserManager.Implement.pdb
+D:\MonHOC\soa\UserManager\UserManager.Implement\bin\Debug\net8.0\UserManager.Contract.dll
+D:\MonHOC\soa\UserManager\UserManager.Implement\bin\Debug\net8.0\UserManager.Contract.pdb
+D:\MonHOC\soa\UserManager\UserManager.Implement\obj\Debug\net8.0\UserManager.Implement.csproj.AssemblyReference.cache
+D:\MonHOC\soa\UserManager\UserManager.Implement\obj\Debug\net8.0\UserManager.Implement.GeneratedMSBuildEditorConfig.editorconfig
+D:\MonHOC\soa\UserManager\UserManager.Implement\obj\Debug\net8.0\UserManager.Implement.AssemblyInfoInputs.cache
+D:\MonHOC\soa\UserManager\UserManager.Implement\obj\Debug\net8.0\UserManager.Implement.AssemblyInfo.cs
+D:\MonHOC\soa\UserManager\UserManager.Implement\obj\Debug\net8.0\UserManager.Implement.csproj.CoreCompileInputs.cache
+D:\MonHOC\soa\UserManager\UserManager.Implement\obj\Debug\net8.0\UserMana.E11DA8FC.Up2Date
+D:\MonHOC\soa\UserManager\UserManager.Implement\obj\Debug\net8.0\UserManager.Implement.dll
+D:\MonHOC\soa\UserManager\UserManager.Implement\obj\Debug\net8.0\refint\UserManager.Implement.dll
+D:\MonHOC\soa\UserManager\UserManager.Implement\obj\Debug\net8.0\UserManager.Implement.pdb
+D:\MonHOC\soa\UserManager\UserManager.Implement\obj\Debug\net8.0\UserManager.Implement.genruntimeconfig.cache
+D:\MonHOC\soa\UserManager\UserManager.Implement\obj\Debug\net8.0\ref\UserManager.Implement.dll
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\UserManager\UserManager.Implement\bin\Debug\net8.0\UserManager.Implement.deps.json
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\UserManager\UserManager.Implement\bin\Debug\net8.0\UserManager.Implement.runtimeconfig.json
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\UserManager\UserManager.Implement\bin\Debug\net8.0\UserManager.Implement.dll
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\UserManager\UserManager.Implement\bin\Debug\net8.0\UserManager.Implement.pdb
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\UserManager\UserManager.Implement\bin\Debug\net8.0\UserManager.Contract.dll
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\UserManager\UserManager.Implement\bin\Debug\net8.0\UserManager.Contract.pdb
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\UserManager\UserManager.Implement\obj\Debug\net8.0\UserManager.Implement.csproj.AssemblyReference.cache
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\UserManager\UserManager.Implement\obj\Debug\net8.0\UserManager.Implement.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\UserManager\UserManager.Implement\obj\Debug\net8.0\UserManager.Implement.AssemblyInfoInputs.cache
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\UserManager\UserManager.Implement\obj\Debug\net8.0\UserManager.Implement.AssemblyInfo.cs
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\UserManager\UserManager.Implement\obj\Debug\net8.0\UserManager.Implement.csproj.CoreCompileInputs.cache
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\UserManager\UserManager.Implement\obj\Debug\net8.0\UserManager.Implement.sourcelink.json
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\UserManager\UserManager.Implement\obj\Debug\net8.0\UserMana.E11DA8FC.Up2Date
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\UserManager\UserManager.Implement\obj\Debug\net8.0\UserManager.Implement.dll
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\UserManager\UserManager.Implement\obj\Debug\net8.0\refint\UserManager.Implement.dll
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\UserManager\UserManager.Implement\obj\Debug\net8.0\UserManager.Implement.pdb
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\UserManager\UserManager.Implement\obj\Debug\net8.0\UserManager.Implement.genruntimeconfig.cache
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\UserManager\UserManager.Implement\obj\Debug\net8.0\ref\UserManager.Implement.dll

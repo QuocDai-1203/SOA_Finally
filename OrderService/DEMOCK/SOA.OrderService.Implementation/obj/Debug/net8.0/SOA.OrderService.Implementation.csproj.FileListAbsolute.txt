@@ -1,0 +1,35 @@
+D:\Desktop\demosql2\SOA.NET\DEMOCK\SOA.OrderService.Implementation\bin\Debug\net8.0\SOA.OrderService.Implementation.deps.json
+D:\Desktop\demosql2\SOA.NET\DEMOCK\SOA.OrderService.Implementation\bin\Debug\net8.0\SOA.OrderService.Implementation.runtimeconfig.json
+D:\Desktop\demosql2\SOA.NET\DEMOCK\SOA.OrderService.Implementation\bin\Debug\net8.0\SOA.OrderService.Implementation.dll
+D:\Desktop\demosql2\SOA.NET\DEMOCK\SOA.OrderService.Implementation\bin\Debug\net8.0\SOA.OrderService.Implementation.pdb
+D:\Desktop\demosql2\SOA.NET\DEMOCK\SOA.OrderService.Implementation\bin\Debug\net8.0\SOA.OrderService.Contracts.dll
+D:\Desktop\demosql2\SOA.NET\DEMOCK\SOA.OrderService.Implementation\bin\Debug\net8.0\SOA.OrderService.Contracts.pdb
+D:\Desktop\demosql2\SOA.NET\DEMOCK\SOA.OrderService.Implementation\obj\Debug\net8.0\SOA.OrderService.Implementation.csproj.AssemblyReference.cache
+D:\Desktop\demosql2\SOA.NET\DEMOCK\SOA.OrderService.Implementation\obj\Debug\net8.0\SOA.OrderService.Implementation.GeneratedMSBuildEditorConfig.editorconfig
+D:\Desktop\demosql2\SOA.NET\DEMOCK\SOA.OrderService.Implementation\obj\Debug\net8.0\SOA.OrderService.Implementation.AssemblyInfoInputs.cache
+D:\Desktop\demosql2\SOA.NET\DEMOCK\SOA.OrderService.Implementation\obj\Debug\net8.0\SOA.OrderService.Implementation.AssemblyInfo.cs
+D:\Desktop\demosql2\SOA.NET\DEMOCK\SOA.OrderService.Implementation\obj\Debug\net8.0\SOA.OrderService.Implementation.csproj.CoreCompileInputs.cache
+D:\Desktop\demosql2\SOA.NET\DEMOCK\SOA.OrderService.Implementation\obj\Debug\net8.0\SOA.Orde.EA57190D.Up2Date
+D:\Desktop\demosql2\SOA.NET\DEMOCK\SOA.OrderService.Implementation\obj\Debug\net8.0\SOA.OrderService.Implementation.dll
+D:\Desktop\demosql2\SOA.NET\DEMOCK\SOA.OrderService.Implementation\obj\Debug\net8.0\refint\SOA.OrderService.Implementation.dll
+D:\Desktop\demosql2\SOA.NET\DEMOCK\SOA.OrderService.Implementation\obj\Debug\net8.0\SOA.OrderService.Implementation.pdb
+D:\Desktop\demosql2\SOA.NET\DEMOCK\SOA.OrderService.Implementation\obj\Debug\net8.0\SOA.OrderService.Implementation.genruntimeconfig.cache
+D:\Desktop\demosql2\SOA.NET\DEMOCK\SOA.OrderService.Implementation\obj\Debug\net8.0\ref\SOA.OrderService.Implementation.dll
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\OrderService\DEMOCK\SOA.OrderService.Implementation\bin\Debug\net8.0\SOA.OrderService.Implementation.deps.json
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\OrderService\DEMOCK\SOA.OrderService.Implementation\bin\Debug\net8.0\SOA.OrderService.Implementation.runtimeconfig.json
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\OrderService\DEMOCK\SOA.OrderService.Implementation\bin\Debug\net8.0\SOA.OrderService.Implementation.dll
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\OrderService\DEMOCK\SOA.OrderService.Implementation\bin\Debug\net8.0\SOA.OrderService.Implementation.pdb
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\OrderService\DEMOCK\SOA.OrderService.Implementation\bin\Debug\net8.0\SOA.OrderService.Contracts.dll
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\OrderService\DEMOCK\SOA.OrderService.Implementation\bin\Debug\net8.0\SOA.OrderService.Contracts.pdb
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\OrderService\DEMOCK\SOA.OrderService.Implementation\obj\Debug\net8.0\SOA.OrderService.Implementation.csproj.AssemblyReference.cache
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\OrderService\DEMOCK\SOA.OrderService.Implementation\obj\Debug\net8.0\SOA.OrderService.Implementation.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\OrderService\DEMOCK\SOA.OrderService.Implementation\obj\Debug\net8.0\SOA.OrderService.Implementation.AssemblyInfoInputs.cache
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\OrderService\DEMOCK\SOA.OrderService.Implementation\obj\Debug\net8.0\SOA.OrderService.Implementation.AssemblyInfo.cs
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\OrderService\DEMOCK\SOA.OrderService.Implementation\obj\Debug\net8.0\SOA.OrderService.Implementation.csproj.CoreCompileInputs.cache
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\OrderService\DEMOCK\SOA.OrderService.Implementation\obj\Debug\net8.0\SOA.OrderService.Implementation.sourcelink.json
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\OrderService\DEMOCK\SOA.OrderService.Implementation\obj\Debug\net8.0\SOA.Orde.EA57190D.Up2Date
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\OrderService\DEMOCK\SOA.OrderService.Implementation\obj\Debug\net8.0\SOA.OrderService.Implementation.dll
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\OrderService\DEMOCK\SOA.OrderService.Implementation\obj\Debug\net8.0\refint\SOA.OrderService.Implementation.dll
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\OrderService\DEMOCK\SOA.OrderService.Implementation\obj\Debug\net8.0\SOA.OrderService.Implementation.pdb
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\OrderService\DEMOCK\SOA.OrderService.Implementation\obj\Debug\net8.0\SOA.OrderService.Implementation.genruntimeconfig.cache
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\OrderService\DEMOCK\SOA.OrderService.Implementation\obj\Debug\net8.0\ref\SOA.OrderService.Implementation.dll

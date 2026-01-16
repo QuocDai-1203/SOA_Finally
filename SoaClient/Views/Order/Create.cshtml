@@ -1,0 +1,238 @@
+﻿@{
+    ViewData["Title"] = "Lập Phiếu Xuất Kho";
+    // LƯU Ý: Đổi thành ViewBag.ProductList để khớp với Controller vừa sửa
+    var productList = ViewBag.ProductList as List<SoaClient.Models.ProductViewModel>;
+}
+
+<div class="container mt-4">
+    <div class="d-flex justify-content-between align-items-center mb-4 border-bottom pb-2">
+        <h2 class="text-primary"><i class="fa-solid fa-file-invoice"></i> LẬP PHIẾU BÁN HÀNG / XUẤT KHO</h2>
+        <a asp-action="Index" class="btn btn-outline-secondary btn-sm">Xem lịch sử xuất hàng</a>
+    </div>
+
+    <div class="row">
+        <div class="col-12 mb-3">
+            <div class="card shadow-sm">
+                <div class="card-body py-2 bg-light">
+                    <div class="row align-items-center">
+                        <label class="col-md-2 fw-bold text-end">Khách mua hàng:</label>
+                        <div class="col-md-4">
+                            <input type="text" id="txtCustomer" class="form-control" placeholder="Nhập tên khách hoặc SĐT..." />
+                        </div>
+                        <div class="col-md-6 text-end text-muted small">
+                            * Nhập tên khách để lưu công nợ hoặc lịch sử mua
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card shadow h-100">
+                <div class="card-header bg-info text-white fw-bold">1. Chọn Vật tư</div>
+                <div class="card-body">
+                    <div class="mb-3">
+                        <label class="form-label">Tên vật tư (Tồn kho):</label>
+                        <select id="ddlProduct" class="form-control" size="10" style="height: 250px;">
+                            @if (productList != null && productList.Any())
+                            {
+                                foreach (var p in productList)
+                                {
+                                    // Logic hiển thị: Tên + Giá + Tồn
+                                    string displayText = $"{p.Name} (Giá: {p.Price:N0} - Tồn: {p.Quantity})";
+
+                                    if (p.Quantity > 0)
+                                    {
+                                        // CÒN HÀNG: Cho phép chọn
+                                        <option value="@p.ProductId"
+                                                data-price="@p.Price"
+                                                data-name="@p.Name"
+                                                data-quantity="@p.Quantity"
+                                                class="py-1">
+                                            ✅ @displayText
+                                        </option>
+                                    }
+                                    else
+                                    {
+                                        // HẾT HÀNG: Disable, chữ đỏ
+                                        <option value="@p.ProductId" disabled class="text-danger fw-bold py-1">
+                                            ❌ @displayText - HẾT HÀNG
+                                        </option>
+                                    }
+                                }
+                            }
+                            else
+                            {
+                                <option disabled>Không có sản phẩm nào</option>
+                            }
+                        </select>
+                    </div>
+                    <div class="mb-3">
+                        <label class="form-label">Số lượng xuất:</label>
+                        <input type="number" id="txtQuantity" class="form-control form-control-lg text-center fw-bold" value="1" min="1" />
+                    </div>
+                    <button class="btn btn-primary w-100" onclick="addToTable()">
+                        <i class="fa-solid fa-arrow-right"></i> Thêm vào phiếu
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-8">
+            <div class="card shadow h-100">
+                <div class="card-header bg-success text-white fw-bold">2. Chi tiết Phiếu xuất</div>
+                <div class="card-body p-0">
+                    <table class="table table-striped table-hover mb-0">
+                        <thead class="table-light">
+                            <tr>
+                                <th>Tên Vật tư</th>
+                                <th class="text-center">Số lượng</th>
+                                <th class="text-end">Đơn giá</th>
+                                <th class="text-end">Thành tiền</th>
+                                <th class="text-center">Xóa</th>
+                            </tr>
+                        </thead>
+                        <tbody id="cartBody">
+                        </tbody>
+                        <tfoot class="bg-light fw-bold">
+                            <tr>
+                                <td colspan="3" class="text-end fs-5">TỔNG CỘNG PHẢI THU:</td>
+                                <td class="text-end fs-4 text-danger" id="lblTotal">0</td>
+                                <td>VNĐ</td>
+                            </tr>
+                        </tfoot>
+                    </table>
+                </div>
+                <div class="card-footer bg-white text-end">
+                    <button class="btn btn-secondary me-2" onclick="location.reload()">Hủy phiếu</button>
+                    <button class="btn btn-success btn-lg" onclick="saveOrder()">
+                        <i class="fa-solid fa-floppy-disk"></i> LƯU PHIẾU & XUẤT KHO
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    <script>
+        // Mảng chứa các món hàng trong phiếu
+        let invoiceItems = [];
+
+        function addToTable() {
+            let ddl = document.getElementById("ddlProduct");
+
+            // Kiểm tra xem có chọn dòng nào không
+            if (ddl.selectedIndex < 0) {
+                alert("Vui lòng chọn vật tư trong danh sách!");
+                return;
+            }
+
+            let option = ddl.options[ddl.selectedIndex];
+
+            // Lấy dữ liệu từ attribute data-
+            let productId = option.value;
+            let productName = option.getAttribute("data-name");
+            let price = parseFloat(option.getAttribute("data-price"));
+            let maxStock = parseInt(option.getAttribute("data-quantity")); // Lấy tồn kho thực tế
+
+            let quantityInput = document.getElementById("txtQuantity");
+            let quantity = parseInt(quantityInput.value);
+
+            if (quantity <= 0) { alert("Số lượng xuất phải > 0"); return; }
+
+            // (Tùy chọn) Kiểm tra số lượng nhập có vượt quá tồn kho không?
+            if (quantity > maxStock) {
+                alert("⚠️ Cảnh báo: Số lượng xuất (" + quantity + ") lớn hơn tồn kho (" + maxStock + ")!");
+                return;
+            }
+
+            // Logic cộng dồn số lượng nếu trùng sản phẩm
+            let existingItem = invoiceItems.find(x => x.ProductId == productId);
+            if (existingItem) {
+                existingItem.Quantity += quantity;
+            } else {
+                invoiceItems.push({
+                    ProductId: parseInt(productId),
+                    ProductName: productName,
+                    Quantity: quantity,
+                    Price: price
+                });
+            }
+
+            // Reset ô số lượng về 1 cho tiện nhập tiếp
+            quantityInput.value = 1;
+
+            renderInvoice();
+        }
+
+        function renderInvoice() {
+            let tbody = document.getElementById("cartBody");
+            tbody.innerHTML = "";
+            let total = 0;
+
+            invoiceItems.forEach((item, index) => {
+                let amount = item.Quantity * item.Price;
+                total += amount;
+
+                let row = `<tr>
+                            <td>${item.ProductName}</td>
+                            <td class="text-center fw-bold">${item.Quantity}</td>
+                            <td class="text-end">${item.Price.toLocaleString('vi-VN')}</td>
+                            <td class="text-end fw-bold text-primary">${amount.toLocaleString('vi-VN')}</td>
+                            <td class="text-center">
+                                <button class='btn btn-sm btn-outline-danger border-0' onclick='removeItem(${index})'>
+                                    <i class="fa-solid fa-trash"></i>
+                                </button>
+                            </td>
+                        </tr>`;
+                tbody.innerHTML += row;
+            });
+
+            document.getElementById("lblTotal").innerText = total.toLocaleString('vi-VN');
+        }
+
+        function removeItem(index) {
+            invoiceItems.splice(index, 1);
+            renderInvoice();
+        }
+
+        function saveOrder() {
+            if (invoiceItems.length === 0) { alert("Phiếu chưa có hàng!"); return; }
+
+            let customerName = document.getElementById("txtCustomer").value;
+            if (!customerName) customerName = "Khách lẻ";
+
+            // Hiệu ứng Loading nút bấm
+            let btn = event.currentTarget;
+            let originalText = btn.innerHTML;
+            btn.innerHTML = '<i class="fa-solid fa-spinner fa-spin"></i> Đang xử lý...';
+            btn.disabled = true;
+
+            fetch('/Order/Create', {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify({
+                    CustomerId: customerName,
+                    OrderItems: invoiceItems
+                })
+            })
+                .then(res => res.json())
+                .then(data => {
+                    if (data.success) {
+                        alert("✅ Đã xuất kho thành công!");
+                        window.location.href = "/Order/Index";
+                    } else {
+                        alert("❌ Lỗi: " + data.message);
+                        btn.innerHTML = originalText;
+                        btn.disabled = false;
+                    }
+                })
+                .catch(err => {
+                    alert("Lỗi kết nối Server!");
+                    btn.innerHTML = originalText;
+                    btn.disabled = false;
+                });
+        }
+    </script>
+}

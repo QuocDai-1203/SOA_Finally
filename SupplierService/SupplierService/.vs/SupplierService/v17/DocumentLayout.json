@@ -1,0 +1,232 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Desktop\\demosql2\\SOA.NET\\SupplierService\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2572819F-2D27-492C-AB24-9ED4737D4391}|SOA.SupplierService.API\\SOA.SupplierService.API.csproj|d:\\desktop\\demosql2\\soa.net\\supplierservice\\soa.supplierservice.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2572819F-2D27-492C-AB24-9ED4737D4391}|SOA.SupplierService.API\\SOA.SupplierService.API.csproj|solutionrelative:soa.supplierservice.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2572819F-2D27-492C-AB24-9ED4737D4391}|SOA.SupplierService.API\\SOA.SupplierService.API.csproj|d:\\desktop\\demosql2\\soa.net\\supplierservice\\soa.supplierservice.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{2572819F-2D27-492C-AB24-9ED4737D4391}|SOA.SupplierService.API\\SOA.SupplierService.API.csproj|solutionrelative:soa.supplierservice.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A51B8D63-C2D0-43D3-9FE9-D70AC7F2C102}|SOA.SupplierService.Implementation\\SOA.SupplierService.Implementation.csproj|d:\\desktop\\demosql2\\soa.net\\supplierservice\\soa.supplierservice.implementation\\data\\supplierdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A51B8D63-C2D0-43D3-9FE9-D70AC7F2C102}|SOA.SupplierService.Implementation\\SOA.SupplierService.Implementation.csproj|solutionrelative:soa.supplierservice.implementation\\data\\supplierdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A51B8D63-C2D0-43D3-9FE9-D70AC7F2C102}|SOA.SupplierService.Implementation\\SOA.SupplierService.Implementation.csproj|d:\\desktop\\demosql2\\soa.net\\supplierservice\\soa.supplierservice.implementation\\supplierservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A51B8D63-C2D0-43D3-9FE9-D70AC7F2C102}|SOA.SupplierService.Implementation\\SOA.SupplierService.Implementation.csproj|solutionrelative:soa.supplierservice.implementation\\supplierservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Desktop\\demosql2\\SOA.NET\\SupplierService\\SOA.SupplierService.Implementation\\Migrations\\20251126043526_SupplierFinalSetup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:SOA.SupplierService.Implementation\\Migrations\\20251126043526_SupplierFinalSetup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Desktop\\demosql2\\SOA.NET\\SupplierService\\SOA.SupplierService.Implementation\\Migrations\\20251126042347_SupplierInitialCreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:SOA.SupplierService.Implementation\\Migrations\\20251126042347_SupplierInitialCreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2572819F-2D27-492C-AB24-9ED4737D4391}|SOA.SupplierService.API\\SOA.SupplierService.API.csproj|d:\\desktop\\demosql2\\soa.net\\supplierservice\\soa.supplierservice.api\\controllers\\supplierscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2572819F-2D27-492C-AB24-9ED4737D4391}|SOA.SupplierService.API\\SOA.SupplierService.API.csproj|solutionrelative:soa.supplierservice.api\\controllers\\supplierscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E757D482-B9BF-4F87-B432-CC883BFB988C}|SOA.SupplierService.Contracts\\SOA.SupplierService.Contracts.csproj|d:\\desktop\\demosql2\\soa.net\\supplierservice\\soa.supplierservice.contracts\\models\\supplier.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E757D482-B9BF-4F87-B432-CC883BFB988C}|SOA.SupplierService.Contracts\\SOA.SupplierService.Contracts.csproj|solutionrelative:soa.supplierservice.contracts\\models\\supplier.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2572819F-2D27-492C-AB24-9ED4737D4391}|SOA.SupplierService.API\\SOA.SupplierService.API.csproj|d:\\desktop\\demosql2\\soa.net\\supplierservice\\soa.supplierservice.api\\soa.supplierservice.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{2572819F-2D27-492C-AB24-9ED4737D4391}|SOA.SupplierService.API\\SOA.SupplierService.API.csproj|solutionrelative:soa.supplierservice.api\\soa.supplierservice.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E757D482-B9BF-4F87-B432-CC883BFB988C}|SOA.SupplierService.Contracts\\SOA.SupplierService.Contracts.csproj|d:\\desktop\\demosql2\\soa.net\\supplierservice\\soa.supplierservice.contracts\\isupplierservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E757D482-B9BF-4F87-B432-CC883BFB988C}|SOA.SupplierService.Contracts\\SOA.SupplierService.Contracts.csproj|solutionrelative:soa.supplierservice.contracts\\isupplierservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 10,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{6324226f-61b6-4f28-92ee-18d4b5fe1e48}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "20251126043526_SupplierFinalSetup.cs",
+              "DocumentMoniker": "D:\\Desktop\\demosql2\\SOA.NET\\SupplierService\\SOA.SupplierService.Implementation\\Migrations\\20251126043526_SupplierFinalSetup.cs",
+              "RelativeDocumentMoniker": "SOA.SupplierService.Implementation\\Migrations\\20251126043526_SupplierFinalSetup.cs",
+              "ToolTip": "D:\\Desktop\\demosql2\\SOA.NET\\SupplierService\\SOA.SupplierService.Implementation\\Migrations\\20251126043526_SupplierFinalSetup.cs",
+              "RelativeToolTip": "SOA.SupplierService.Implementation\\Migrations\\20251126043526_SupplierFinalSetup.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T04:35:26.345Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "SuppliersController.cs",
+              "DocumentMoniker": "D:\\Desktop\\demosql2\\SOA.NET\\SupplierService\\SOA.SupplierService.API\\Controllers\\SuppliersController.cs",
+              "RelativeDocumentMoniker": "SOA.SupplierService.API\\Controllers\\SuppliersController.cs",
+              "ToolTip": "D:\\Desktop\\demosql2\\SOA.NET\\SupplierService\\SOA.SupplierService.API\\Controllers\\SuppliersController.cs",
+              "RelativeToolTip": "SOA.SupplierService.API\\Controllers\\SuppliersController.cs",
+              "ViewState": "AQIAADMAAAAAAAAAAAA8wEkAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T04:20:54.893Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Desktop\\demosql2\\SOA.NET\\SupplierService\\SOA.SupplierService.API\\Program.cs",
+              "RelativeDocumentMoniker": "SOA.SupplierService.API\\Program.cs",
+              "ToolTip": "D:\\Desktop\\demosql2\\SOA.NET\\SupplierService\\SOA.SupplierService.API\\Program.cs",
+              "RelativeToolTip": "SOA.SupplierService.API\\Program.cs",
+              "ViewState": "AQIAAAsAAAAAAAAAAAAewBEAAAAeAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T04:20:41.404Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\Desktop\\demosql2\\SOA.NET\\SupplierService\\SOA.SupplierService.API\\appsettings.json",
+              "RelativeDocumentMoniker": "SOA.SupplierService.API\\appsettings.json",
+              "ToolTip": "D:\\Desktop\\demosql2\\SOA.NET\\SupplierService\\SOA.SupplierService.API\\appsettings.json",
+              "RelativeToolTip": "SOA.SupplierService.API\\appsettings.json",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAsAAAAVAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-26T04:19:34.31Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "SOA.SupplierService.API",
+              "DocumentMoniker": "D:\\Desktop\\demosql2\\SOA.NET\\SupplierService\\SOA.SupplierService.API\\SOA.SupplierService.API.csproj",
+              "RelativeDocumentMoniker": "SOA.SupplierService.API\\SOA.SupplierService.API.csproj",
+              "ToolTip": "D:\\Desktop\\demosql2\\SOA.NET\\SupplierService\\SOA.SupplierService.API\\SOA.SupplierService.API.csproj",
+              "RelativeToolTip": "SOA.SupplierService.API\\SOA.SupplierService.API.csproj",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-26T04:16:06.929Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "SupplierService.cs",
+              "DocumentMoniker": "D:\\Desktop\\demosql2\\SOA.NET\\SupplierService\\SOA.SupplierService.Implementation\\SupplierService.cs",
+              "RelativeDocumentMoniker": "SOA.SupplierService.Implementation\\SupplierService.cs",
+              "ToolTip": "D:\\Desktop\\demosql2\\SOA.NET\\SupplierService\\SOA.SupplierService.Implementation\\SupplierService.cs",
+              "RelativeToolTip": "SOA.SupplierService.Implementation\\SupplierService.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAD4AAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T04:15:31.501Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "SupplierDbContext.cs",
+              "DocumentMoniker": "D:\\Desktop\\demosql2\\SOA.NET\\SupplierService\\SOA.SupplierService.Implementation\\Data\\SupplierDbContext.cs",
+              "RelativeDocumentMoniker": "SOA.SupplierService.Implementation\\Data\\SupplierDbContext.cs",
+              "ToolTip": "D:\\Desktop\\demosql2\\SOA.NET\\SupplierService\\SOA.SupplierService.Implementation\\Data\\SupplierDbContext.cs",
+              "RelativeToolTip": "SOA.SupplierService.Implementation\\Data\\SupplierDbContext.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAcAAABDAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T04:14:58.487Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "20251126042347_SupplierInitialCreate.cs",
+              "DocumentMoniker": "D:\\Desktop\\demosql2\\SOA.NET\\SupplierService\\SOA.SupplierService.Implementation\\Migrations\\20251126042347_SupplierInitialCreate.cs",
+              "RelativeDocumentMoniker": "SOA.SupplierService.Implementation\\Migrations\\20251126042347_SupplierInitialCreate.cs",
+              "ToolTip": "D:\\Desktop\\demosql2\\SOA.NET\\SupplierService\\SOA.SupplierService.Implementation\\Migrations\\20251126042347_SupplierInitialCreate.cs",
+              "RelativeToolTip": "SOA.SupplierService.Implementation\\Migrations\\20251126042347_SupplierInitialCreate.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T04:23:47.221Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ISupplierService.cs",
+              "DocumentMoniker": "D:\\Desktop\\demosql2\\SOA.NET\\SupplierService\\SOA.SupplierService.Contracts\\ISupplierService.cs",
+              "RelativeDocumentMoniker": "SOA.SupplierService.Contracts\\ISupplierService.cs",
+              "ToolTip": "D:\\Desktop\\demosql2\\SOA.NET\\SupplierService\\SOA.SupplierService.Contracts\\ISupplierService.cs",
+              "RelativeToolTip": "SOA.SupplierService.Contracts\\ISupplierService.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA4AAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T04:10:54.351Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Supplier.cs",
+              "DocumentMoniker": "D:\\Desktop\\demosql2\\SOA.NET\\SupplierService\\SOA.SupplierService.Contracts\\Models\\Supplier.cs",
+              "RelativeDocumentMoniker": "SOA.SupplierService.Contracts\\Models\\Supplier.cs",
+              "ToolTip": "D:\\Desktop\\demosql2\\SOA.NET\\SupplierService\\SOA.SupplierService.Contracts\\Models\\Supplier.cs",
+              "RelativeToolTip": "SOA.SupplierService.Contracts\\Models\\Supplier.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAsAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T04:08:37.363Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

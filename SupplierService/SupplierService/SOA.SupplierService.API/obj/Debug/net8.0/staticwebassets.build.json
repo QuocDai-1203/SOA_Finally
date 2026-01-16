@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "8qp0wJqbVCrHmswVXcKZ7+IBOZXFN6oTvDMurTQIQeI=",
+  "Source": "SOA.SupplierService.API",
+  "BasePath": "_content/SOA.SupplierService.API",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}

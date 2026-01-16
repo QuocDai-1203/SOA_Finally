@@ -1,0 +1,6 @@
+@SOA.OrderService.API_HostAddress = http://localhost:5029
+
+GET {{SOA.OrderService.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

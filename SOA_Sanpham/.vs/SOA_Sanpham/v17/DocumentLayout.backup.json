@@ -1,0 +1,236 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Khoa\\ASP NET\\SOA_Sanpham\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A56703E8-F65B-4C03-B8C3-F879E50F80B2}|ProductService.API\\ProductService.API.csproj|c:\\users\\khoa\\asp net\\soa_sanpham\\productservice.api\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A56703E8-F65B-4C03-B8C3-F879E50F80B2}|ProductService.API\\ProductService.API.csproj|solutionrelative:productservice.api\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37CD79F1-6800-4646-8771-D29A4ACF296F}|ProductService.Implement\\ProductService.Implement.csproj|c:\\users\\khoa\\asp net\\soa_sanpham\\productservice.implement\\migrations\\20251116080053_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{37CD79F1-6800-4646-8771-D29A4ACF296F}|ProductService.Implement\\ProductService.Implement.csproj|solutionrelative:productservice.implement\\migrations\\20251116080053_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37CD79F1-6800-4646-8771-D29A4ACF296F}|ProductService.Implement\\ProductService.Implement.csproj|c:\\users\\khoa\\asp net\\soa_sanpham\\productservice.implement\\migrations\\20251117064913_adduseridtoproduct.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{37CD79F1-6800-4646-8771-D29A4ACF296F}|ProductService.Implement\\ProductService.Implement.csproj|solutionrelative:productservice.implement\\migrations\\20251117064913_adduseridtoproduct.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37CD79F1-6800-4646-8771-D29A4ACF296F}|ProductService.Implement\\ProductService.Implement.csproj|c:\\users\\khoa\\asp net\\soa_sanpham\\productservice.implement\\migrations\\productdbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{37CD79F1-6800-4646-8771-D29A4ACF296F}|ProductService.Implement\\ProductService.Implement.csproj|solutionrelative:productservice.implement\\migrations\\productdbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A56703E8-F65B-4C03-B8C3-F879E50F80B2}|ProductService.API\\ProductService.API.csproj|c:\\users\\khoa\\asp net\\soa_sanpham\\productservice.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A56703E8-F65B-4C03-B8C3-F879E50F80B2}|ProductService.API\\ProductService.API.csproj|solutionrelative:productservice.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37CD79F1-6800-4646-8771-D29A4ACF296F}|ProductService.Implement\\ProductService.Implement.csproj|c:\\users\\khoa\\asp net\\soa_sanpham\\productservice.implement\\services\\productserviceimpl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{37CD79F1-6800-4646-8771-D29A4ACF296F}|ProductService.Implement\\ProductService.Implement.csproj|solutionrelative:productservice.implement\\services\\productserviceimpl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37CD79F1-6800-4646-8771-D29A4ACF296F}|ProductService.Implement\\ProductService.Implement.csproj|c:\\users\\khoa\\asp net\\soa_sanpham\\productservice.implement\\repositories\\productrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{37CD79F1-6800-4646-8771-D29A4ACF296F}|ProductService.Implement\\ProductService.Implement.csproj|solutionrelative:productservice.implement\\repositories\\productrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1180E31-664C-4C27-A2B7-C5AD6AA2E251}|ProductService.Contract\\ProductService.Contract.csproj|c:\\users\\khoa\\asp net\\soa_sanpham\\productservice.contract\\interfaces\\iproductservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B1180E31-664C-4C27-A2B7-C5AD6AA2E251}|ProductService.Contract\\ProductService.Contract.csproj|solutionrelative:productservice.contract\\interfaces\\iproductservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1180E31-664C-4C27-A2B7-C5AD6AA2E251}|ProductService.Contract\\ProductService.Contract.csproj|c:\\users\\khoa\\asp net\\soa_sanpham\\productservice.contract\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B1180E31-664C-4C27-A2B7-C5AD6AA2E251}|ProductService.Contract\\ProductService.Contract.csproj|solutionrelative:productservice.contract\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37CD79F1-6800-4646-8771-D29A4ACF296F}|ProductService.Implement\\ProductService.Implement.csproj|c:\\users\\khoa\\asp net\\soa_sanpham\\productservice.implement\\data\\productdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{37CD79F1-6800-4646-8771-D29A4ACF296F}|ProductService.Implement\\ProductService.Implement.csproj|solutionrelative:productservice.implement\\data\\productdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A56703E8-F65B-4C03-B8C3-F879E50F80B2}|ProductService.API\\ProductService.API.csproj|c:\\users\\khoa\\asp net\\soa_sanpham\\productservice.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A56703E8-F65B-4C03-B8C3-F879E50F80B2}|ProductService.API\\ProductService.API.csproj|solutionrelative:productservice.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{74946827-37a0-11d2-a273-00c04f8ef4ff}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ProductDbContextModelSnapshot.cs",
+              "DocumentMoniker": "C:\\Users\\Khoa\\ASP NET\\SOA_Sanpham\\ProductService.Implement\\Migrations\\ProductDbContextModelSnapshot.cs",
+              "RelativeDocumentMoniker": "ProductService.Implement\\Migrations\\ProductDbContextModelSnapshot.cs",
+              "ToolTip": "C:\\Users\\Khoa\\ASP NET\\SOA_Sanpham\\ProductService.Implement\\Migrations\\ProductDbContextModelSnapshot.cs",
+              "RelativeToolTip": "ProductService.Implement\\Migrations\\ProductDbContextModelSnapshot.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T06:49:36.623Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "20251117064913_AddUserIdToProduct.cs",
+              "DocumentMoniker": "C:\\Users\\Khoa\\ASP NET\\SOA_Sanpham\\ProductService.Implement\\Migrations\\20251117064913_AddUserIdToProduct.cs",
+              "RelativeDocumentMoniker": "ProductService.Implement\\Migrations\\20251117064913_AddUserIdToProduct.cs",
+              "ToolTip": "C:\\Users\\Khoa\\ASP NET\\SOA_Sanpham\\ProductService.Implement\\Migrations\\20251117064913_AddUserIdToProduct.cs",
+              "RelativeToolTip": "ProductService.Implement\\Migrations\\20251117064913_AddUserIdToProduct.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAUwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T06:49:13.903Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ProductController.cs",
+              "DocumentMoniker": "C:\\Users\\Khoa\\ASP NET\\SOA_Sanpham\\ProductService.API\\Controllers\\ProductController.cs",
+              "RelativeDocumentMoniker": "ProductService.API\\Controllers\\ProductController.cs",
+              "ToolTip": "C:\\Users\\Khoa\\ASP NET\\SOA_Sanpham\\ProductService.API\\Controllers\\ProductController.cs",
+              "RelativeToolTip": "ProductService.API\\Controllers\\ProductController.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAA6wBwAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T07:58:08.661Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ProductServiceImpl.cs",
+              "DocumentMoniker": "C:\\Users\\Khoa\\ASP NET\\SOA_Sanpham\\ProductService.Implement\\Services\\ProductServiceImpl.cs",
+              "RelativeDocumentMoniker": "ProductService.Implement\\Services\\ProductServiceImpl.cs",
+              "ToolTip": "C:\\Users\\Khoa\\ASP NET\\SOA_Sanpham\\ProductService.Implement\\Services\\ProductServiceImpl.cs",
+              "RelativeToolTip": "ProductService.Implement\\Services\\ProductServiceImpl.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAA/wBQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T07:55:49.058Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "20251116080053_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Users\\Khoa\\ASP NET\\SOA_Sanpham\\ProductService.Implement\\Migrations\\20251116080053_InitialCreate.cs",
+              "RelativeDocumentMoniker": "ProductService.Implement\\Migrations\\20251116080053_InitialCreate.cs",
+              "ToolTip": "C:\\Users\\Khoa\\ASP NET\\SOA_Sanpham\\ProductService.Implement\\Migrations\\20251116080053_InitialCreate.cs",
+              "RelativeToolTip": "ProductService.Implement\\Migrations\\20251116080053_InitialCreate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T08:00:53.248Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ProductRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Khoa\\ASP NET\\SOA_Sanpham\\ProductService.Implement\\Repositories\\ProductRepository.cs",
+              "RelativeDocumentMoniker": "ProductService.Implement\\Repositories\\ProductRepository.cs",
+              "ToolTip": "C:\\Users\\Khoa\\ASP NET\\SOA_Sanpham\\ProductService.Implement\\Repositories\\ProductRepository.cs",
+              "RelativeToolTip": "ProductService.Implement\\Repositories\\ProductRepository.cs",
+              "ViewState": "AgIAADkAAAAAAAAAAAAuwE4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T07:55:08.678Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ProductDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Khoa\\ASP NET\\SOA_Sanpham\\ProductService.Implement\\Data\\ProductDbContext.cs",
+              "RelativeDocumentMoniker": "ProductService.Implement\\Data\\ProductDbContext.cs",
+              "ToolTip": "C:\\Users\\Khoa\\ASP NET\\SOA_Sanpham\\ProductService.Implement\\Data\\ProductDbContext.cs",
+              "RelativeToolTip": "ProductService.Implement\\Data\\ProductDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T07:52:52.458Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\Khoa\\ASP NET\\SOA_Sanpham\\ProductService.Contract\\Models\\Product.cs",
+              "RelativeDocumentMoniker": "ProductService.Contract\\Models\\Product.cs",
+              "ToolTip": "C:\\Users\\Khoa\\ASP NET\\SOA_Sanpham\\ProductService.Contract\\Models\\Product.cs",
+              "RelativeToolTip": "ProductService.Contract\\Models\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T07:49:42.147Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "IProductService.cs",
+              "DocumentMoniker": "C:\\Users\\Khoa\\ASP NET\\SOA_Sanpham\\ProductService.Contract\\Interfaces\\IProductService.cs",
+              "RelativeDocumentMoniker": "ProductService.Contract\\Interfaces\\IProductService.cs",
+              "ToolTip": "C:\\Users\\Khoa\\ASP NET\\SOA_Sanpham\\ProductService.Contract\\Interfaces\\IProductService.cs",
+              "RelativeToolTip": "ProductService.Contract\\Interfaces\\IProductService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T07:51:49.949Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Khoa\\ASP NET\\SOA_Sanpham\\ProductService.API\\appsettings.json",
+              "RelativeDocumentMoniker": "ProductService.API\\appsettings.json",
+              "ToolTip": "C:\\Users\\Khoa\\ASP NET\\SOA_Sanpham\\ProductService.API\\appsettings.json",
+              "RelativeToolTip": "ProductService.API\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-16T07:57:40.449Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Khoa\\ASP NET\\SOA_Sanpham\\ProductService.API\\Program.cs",
+              "RelativeDocumentMoniker": "ProductService.API\\Program.cs",
+              "ToolTip": "C:\\Users\\Khoa\\ASP NET\\SOA_Sanpham\\ProductService.API\\Program.cs",
+              "RelativeToolTip": "ProductService.API\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T07:57:26.939Z"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

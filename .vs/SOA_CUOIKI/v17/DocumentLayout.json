@@ -1,0 +1,1311 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Khoa\\ASP NET\\SOA_CUOIKI\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6B455083-EE5E-4027-AB55-3D87B0E0973D}|SoaClient\\SoaClient.csproj|c:\\users\\khoa\\asp net\\soa_cuoiki\\soaclient\\views\\order\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6B455083-EE5E-4027-AB55-3D87B0E0973D}|SoaClient\\SoaClient.csproj|solutionrelative:soaclient\\views\\order\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B455083-EE5E-4027-AB55-3D87B0E0973D}|SoaClient\\SoaClient.csproj|c:\\users\\khoa\\asp net\\soa_cuoiki\\soaclient\\views\\order\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6B455083-EE5E-4027-AB55-3D87B0E0973D}|SoaClient\\SoaClient.csproj|solutionrelative:soaclient\\views\\order\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B455083-EE5E-4027-AB55-3D87B0E0973D}|SoaClient\\SoaClient.csproj|c:\\users\\khoa\\asp net\\soa_cuoiki\\soaclient\\controllers\\ordercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B455083-EE5E-4027-AB55-3D87B0E0973D}|SoaClient\\SoaClient.csproj|solutionrelative:soaclient\\controllers\\ordercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B455083-EE5E-4027-AB55-3D87B0E0973D}|SoaClient\\SoaClient.csproj|c:\\users\\khoa\\asp net\\soa_cuoiki\\soaclient\\views\\category\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6B455083-EE5E-4027-AB55-3D87B0E0973D}|SoaClient\\SoaClient.csproj|solutionrelative:soaclient\\views\\category\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B455083-EE5E-4027-AB55-3D87B0E0973D}|SoaClient\\SoaClient.csproj|c:\\users\\khoa\\asp net\\soa_cuoiki\\soaclient\\models\\orderviewmodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B455083-EE5E-4027-AB55-3D87B0E0973D}|SoaClient\\SoaClient.csproj|solutionrelative:soaclient\\models\\orderviewmodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B455083-EE5E-4027-AB55-3D87B0E0973D}|SoaClient\\SoaClient.csproj|c:\\users\\khoa\\asp net\\soa_cuoiki\\soaclient\\models\\productviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B455083-EE5E-4027-AB55-3D87B0E0973D}|SoaClient\\SoaClient.csproj|solutionrelative:soaclient\\models\\productviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C59C7BEF-14FD-4165-9B59-E590B7BFB79D}|OrderService\\DEMOCK\\SOA.OrderService.Contracts\\SOA.OrderService.Contracts.csproj|c:\\users\\khoa\\asp net\\soa_cuoiki\\orderservice\\demock\\soa.orderservice.contracts\\models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C59C7BEF-14FD-4165-9B59-E590B7BFB79D}|OrderService\\DEMOCK\\SOA.OrderService.Contracts\\SOA.OrderService.Contracts.csproj|solutionrelative:orderservice\\demock\\soa.orderservice.contracts\\models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1577AAC1-A689-482A-90E6-0E96D131297A}|OrderService\\DEMOCK\\SOA.OrderService.Implementation\\SOA.OrderService.Implementation.csproj|c:\\users\\khoa\\asp net\\soa_cuoiki\\orderservice\\demock\\soa.orderservice.implementation\\orderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1577AAC1-A689-482A-90E6-0E96D131297A}|OrderService\\DEMOCK\\SOA.OrderService.Implementation\\SOA.OrderService.Implementation.csproj|solutionrelative:orderservice\\demock\\soa.orderservice.implementation\\orderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C656262-3CA9-468A-8721-B0EE82EB6BE6}|OrderService\\DEMOCK\\SOA.OrderService.API\\SOA.OrderService.API.csproj|c:\\users\\khoa\\asp net\\soa_cuoiki\\orderservice\\demock\\soa.orderservice.api\\controllers\\orderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2C656262-3CA9-468A-8721-B0EE82EB6BE6}|OrderService\\DEMOCK\\SOA.OrderService.API\\SOA.OrderService.API.csproj|solutionrelative:orderservice\\demock\\soa.orderservice.api\\controllers\\orderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80F48880-43A9-47D4-BE2C-6D7E5522B4BF}|SOA_Sanpham\\ProductService.API\\ProductService.API.csproj|c:\\users\\khoa\\asp net\\soa_cuoiki\\soa_sanpham\\productservice.api\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{80F48880-43A9-47D4-BE2C-6D7E5522B4BF}|SOA_Sanpham\\ProductService.API\\ProductService.API.csproj|solutionrelative:soa_sanpham\\productservice.api\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B455083-EE5E-4027-AB55-3D87B0E0973D}|SoaClient\\SoaClient.csproj|c:\\users\\khoa\\asp net\\soa_cuoiki\\soaclient\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6B455083-EE5E-4027-AB55-3D87B0E0973D}|SoaClient\\SoaClient.csproj|solutionrelative:soaclient\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A29AAB5E-4105-4A9D-BD36-381C9D0E613D}|SOA_Sanpham\\ProductService.Contract\\ProductService.Contract.csproj|c:\\users\\khoa\\asp net\\soa_cuoiki\\soa_sanpham\\productservice.contract\\interfaces\\iproductservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A29AAB5E-4105-4A9D-BD36-381C9D0E613D}|SOA_Sanpham\\ProductService.Contract\\ProductService.Contract.csproj|solutionrelative:soa_sanpham\\productservice.contract\\interfaces\\iproductservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A29AAB5E-4105-4A9D-BD36-381C9D0E613D}|SOA_Sanpham\\ProductService.Contract\\ProductService.Contract.csproj|c:\\users\\khoa\\asp net\\soa_cuoiki\\soa_sanpham\\productservice.contract\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A29AAB5E-4105-4A9D-BD36-381C9D0E613D}|SOA_Sanpham\\ProductService.Contract\\ProductService.Contract.csproj|solutionrelative:soa_sanpham\\productservice.contract\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B455083-EE5E-4027-AB55-3D87B0E0973D}|SoaClient\\SoaClient.csproj|c:\\users\\khoa\\asp net\\soa_cuoiki\\soaclient\\views\\supplier\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6B455083-EE5E-4027-AB55-3D87B0E0973D}|SoaClient\\SoaClient.csproj|solutionrelative:soaclient\\views\\supplier\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B455083-EE5E-4027-AB55-3D87B0E0973D}|SoaClient\\SoaClient.csproj|c:\\users\\khoa\\asp net\\soa_cuoiki\\soaclient\\views\\supplier\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6B455083-EE5E-4027-AB55-3D87B0E0973D}|SoaClient\\SoaClient.csproj|solutionrelative:soaclient\\views\\supplier\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B455083-EE5E-4027-AB55-3D87B0E0973D}|SoaClient\\SoaClient.csproj|c:\\users\\khoa\\asp net\\soa_cuoiki\\soaclient\\controllers\\suppliercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B455083-EE5E-4027-AB55-3D87B0E0973D}|SoaClient\\SoaClient.csproj|solutionrelative:soaclient\\controllers\\suppliercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80F48880-43A9-47D4-BE2C-6D7E5522B4BF}|SOA_Sanpham\\ProductService.API\\ProductService.API.csproj|c:\\users\\khoa\\asp net\\soa_cuoiki\\soa_sanpham\\productservice.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{80F48880-43A9-47D4-BE2C-6D7E5522B4BF}|SOA_Sanpham\\ProductService.API\\ProductService.API.csproj|solutionrelative:soa_sanpham\\productservice.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F39DC6EA-6F00-4CDE-9426-0BE0E92EBF29}|SOA_Sanpham\\ProductService.Implement\\ProductService.Implement.csproj|c:\\users\\khoa\\asp net\\soa_cuoiki\\soa_sanpham\\productservice.implement\\services\\productserviceimpl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F39DC6EA-6F00-4CDE-9426-0BE0E92EBF29}|SOA_Sanpham\\ProductService.Implement\\ProductService.Implement.csproj|solutionrelative:soa_sanpham\\productservice.implement\\services\\productserviceimpl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80F48880-43A9-47D4-BE2C-6D7E5522B4BF}|SOA_Sanpham\\ProductService.API\\ProductService.API.csproj|c:\\users\\khoa\\asp net\\soa_cuoiki\\soa_sanpham\\productservice.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{80F48880-43A9-47D4-BE2C-6D7E5522B4BF}|SOA_Sanpham\\ProductService.API\\ProductService.API.csproj|solutionrelative:soa_sanpham\\productservice.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B455083-EE5E-4027-AB55-3D87B0E0973D}|SoaClient\\SoaClient.csproj|c:\\users\\khoa\\asp net\\soa_cuoiki\\soaclient\\views\\product\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6B455083-EE5E-4027-AB55-3D87B0E0973D}|SoaClient\\SoaClient.csproj|solutionrelative:soaclient\\views\\product\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B455083-EE5E-4027-AB55-3D87B0E0973D}|SoaClient\\SoaClient.csproj|c:\\users\\khoa\\asp net\\soa_cuoiki\\soaclient\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6B455083-EE5E-4027-AB55-3D87B0E0973D}|SoaClient\\SoaClient.csproj|solutionrelative:soaclient\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B455083-EE5E-4027-AB55-3D87B0E0973D}|SoaClient\\SoaClient.csproj|c:\\users\\khoa\\asp net\\soa_cuoiki\\soaclient\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B455083-EE5E-4027-AB55-3D87B0E0973D}|SoaClient\\SoaClient.csproj|solutionrelative:soaclient\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C59C7BEF-14FD-4165-9B59-E590B7BFB79D}|OrderService\\DEMOCK\\SOA.OrderService.Contracts\\SOA.OrderService.Contracts.csproj|c:\\users\\khoa\\asp net\\soa_cuoiki\\orderservice\\demock\\soa.orderservice.contracts\\iorderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C59C7BEF-14FD-4165-9B59-E590B7BFB79D}|OrderService\\DEMOCK\\SOA.OrderService.Contracts\\SOA.OrderService.Contracts.csproj|solutionrelative:orderservice\\demock\\soa.orderservice.contracts\\iorderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B455083-EE5E-4027-AB55-3D87B0E0973D}|SoaClient\\SoaClient.csproj|c:\\users\\khoa\\asp net\\soa_cuoiki\\soaclient\\views\\supplier\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6B455083-EE5E-4027-AB55-3D87B0E0973D}|SoaClient\\SoaClient.csproj|solutionrelative:soaclient\\views\\supplier\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B455083-EE5E-4027-AB55-3D87B0E0973D}|SoaClient\\SoaClient.csproj|c:\\users\\khoa\\asp net\\soa_cuoiki\\soaclient\\controllers\\inventorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B455083-EE5E-4027-AB55-3D87B0E0973D}|SoaClient\\SoaClient.csproj|solutionrelative:soaclient\\controllers\\inventorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B455083-EE5E-4027-AB55-3D87B0E0973D}|SoaClient\\SoaClient.csproj|c:\\users\\khoa\\asp net\\soa_cuoiki\\soaclient\\models\\supplierviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B455083-EE5E-4027-AB55-3D87B0E0973D}|SoaClient\\SoaClient.csproj|solutionrelative:soaclient\\models\\supplierviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B455083-EE5E-4027-AB55-3D87B0E0973D}|SoaClient\\SoaClient.csproj|c:\\users\\khoa\\asp net\\soa_cuoiki\\soaclient\\models\\inventoryviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B455083-EE5E-4027-AB55-3D87B0E0973D}|SoaClient\\SoaClient.csproj|solutionrelative:soaclient\\models\\inventoryviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B455083-EE5E-4027-AB55-3D87B0E0973D}|SoaClient\\SoaClient.csproj|c:\\users\\khoa\\asp net\\soa_cuoiki\\soaclient\\controllers\\categorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B455083-EE5E-4027-AB55-3D87B0E0973D}|SoaClient\\SoaClient.csproj|solutionrelative:soaclient\\controllers\\categorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B455083-EE5E-4027-AB55-3D87B0E0973D}|SoaClient\\SoaClient.csproj|c:\\users\\khoa\\asp net\\soa_cuoiki\\soaclient\\views\\category\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6B455083-EE5E-4027-AB55-3D87B0E0973D}|SoaClient\\SoaClient.csproj|solutionrelative:soaclient\\views\\category\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B455083-EE5E-4027-AB55-3D87B0E0973D}|SoaClient\\SoaClient.csproj|c:\\users\\khoa\\asp net\\soa_cuoiki\\soaclient\\views\\shared\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6B455083-EE5E-4027-AB55-3D87B0E0973D}|SoaClient\\SoaClient.csproj|solutionrelative:soaclient\\views\\shared\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B455083-EE5E-4027-AB55-3D87B0E0973D}|SoaClient\\SoaClient.csproj|c:\\users\\khoa\\asp net\\soa_cuoiki\\soaclient\\views\\category\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6B455083-EE5E-4027-AB55-3D87B0E0973D}|SoaClient\\SoaClient.csproj|solutionrelative:soaclient\\views\\category\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B455083-EE5E-4027-AB55-3D87B0E0973D}|SoaClient\\SoaClient.csproj|c:\\users\\khoa\\asp net\\soa_cuoiki\\soaclient\\models\\categoryviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B455083-EE5E-4027-AB55-3D87B0E0973D}|SoaClient\\SoaClient.csproj|solutionrelative:soaclient\\models\\categoryviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B455083-EE5E-4027-AB55-3D87B0E0973D}|SoaClient\\SoaClient.csproj|c:\\users\\khoa\\asp net\\soa_cuoiki\\soaclient\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B455083-EE5E-4027-AB55-3D87B0E0973D}|SoaClient\\SoaClient.csproj|solutionrelative:soaclient\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B455083-EE5E-4027-AB55-3D87B0E0973D}|SoaClient\\SoaClient.csproj|c:\\users\\khoa\\asp net\\soa_cuoiki\\soaclient\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B455083-EE5E-4027-AB55-3D87B0E0973D}|SoaClient\\SoaClient.csproj|solutionrelative:soaclient\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{65BAB64B-CCAF-47FE-87A1-40A15324BFD6}|UserManager\\UserManager.Api\\UserManager.Api.csproj|c:\\users\\khoa\\asp net\\soa_cuoiki\\usermanager\\usermanager.api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{65BAB64B-CCAF-47FE-87A1-40A15324BFD6}|UserManager\\UserManager.Api\\UserManager.Api.csproj|solutionrelative:usermanager\\usermanager.api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB493E86-8813-41F5-8074-4068B11B1527}|UserManager\\UserManager.Implement\\UserManager.Implement.csproj|c:\\users\\khoa\\asp net\\soa_cuoiki\\usermanager\\usermanager.implement\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB493E86-8813-41F5-8074-4068B11B1527}|UserManager\\UserManager.Implement\\UserManager.Implement.csproj|solutionrelative:usermanager\\usermanager.implement\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{65BAB64B-CCAF-47FE-87A1-40A15324BFD6}|UserManager\\UserManager.Api\\UserManager.Api.csproj|c:\\users\\khoa\\asp net\\soa_cuoiki\\usermanager\\usermanager.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{65BAB64B-CCAF-47FE-87A1-40A15324BFD6}|UserManager\\UserManager.Api\\UserManager.Api.csproj|solutionrelative:usermanager\\usermanager.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{65BAB64B-CCAF-47FE-87A1-40A15324BFD6}|UserManager\\UserManager.Api\\UserManager.Api.csproj|c:\\users\\khoa\\asp net\\soa_cuoiki\\usermanager\\usermanager.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{65BAB64B-CCAF-47FE-87A1-40A15324BFD6}|UserManager\\UserManager.Api\\UserManager.Api.csproj|solutionrelative:usermanager\\usermanager.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{04BF11D9-EA2D-4F86-B5DF-82D4077B3FC6}|ApiGateway\\ApiGateway.csproj|c:\\users\\khoa\\asp net\\soa_cuoiki\\apigateway\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{04BF11D9-EA2D-4F86-B5DF-82D4077B3FC6}|ApiGateway\\ApiGateway.csproj|solutionrelative:apigateway\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{04BF11D9-EA2D-4F86-B5DF-82D4077B3FC6}|ApiGateway\\ApiGateway.csproj|c:\\users\\khoa\\asp net\\soa_cuoiki\\apigateway\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{04BF11D9-EA2D-4F86-B5DF-82D4077B3FC6}|ApiGateway\\ApiGateway.csproj|solutionrelative:apigateway\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{04BF11D9-EA2D-4F86-B5DF-82D4077B3FC6}|ApiGateway\\ApiGateway.csproj|c:\\users\\khoa\\asp net\\soa_cuoiki\\apigateway\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{04BF11D9-EA2D-4F86-B5DF-82D4077B3FC6}|ApiGateway\\ApiGateway.csproj|solutionrelative:apigateway\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{04BF11D9-EA2D-4F86-B5DF-82D4077B3FC6}|ApiGateway\\ApiGateway.csproj|c:\\users\\khoa\\asp net\\soa_cuoiki\\apigateway\\ocelot.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{04BF11D9-EA2D-4F86-B5DF-82D4077B3FC6}|ApiGateway\\ApiGateway.csproj|solutionrelative:apigateway\\ocelot.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{04BF11D9-EA2D-4F86-B5DF-82D4077B3FC6}|ApiGateway\\ApiGateway.csproj|c:\\users\\khoa\\asp net\\soa_cuoiki\\apigateway\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{04BF11D9-EA2D-4F86-B5DF-82D4077B3FC6}|ApiGateway\\ApiGateway.csproj|solutionrelative:apigateway\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B455083-EE5E-4027-AB55-3D87B0E0973D}|SoaClient\\SoaClient.csproj|c:\\users\\khoa\\asp net\\soa_cuoiki\\soaclient\\models\\authmodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B455083-EE5E-4027-AB55-3D87B0E0973D}|SoaClient\\SoaClient.csproj|solutionrelative:soaclient\\models\\authmodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B455083-EE5E-4027-AB55-3D87B0E0973D}|SoaClient\\SoaClient.csproj|c:\\users\\khoa\\asp net\\soa_cuoiki\\soaclient\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{6B455083-EE5E-4027-AB55-3D87B0E0973D}|SoaClient\\SoaClient.csproj|solutionrelative:soaclient\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B455083-EE5E-4027-AB55-3D87B0E0973D}|SoaClient\\SoaClient.csproj|c:\\users\\khoa\\asp net\\soa_cuoiki\\soaclient\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{6B455083-EE5E-4027-AB55-3D87B0E0973D}|SoaClient\\SoaClient.csproj|solutionrelative:soaclient\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B455083-EE5E-4027-AB55-3D87B0E0973D}|SoaClient\\SoaClient.csproj|c:\\users\\khoa\\asp net\\soa_cuoiki\\soaclient\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{6B455083-EE5E-4027-AB55-3D87B0E0973D}|SoaClient\\SoaClient.csproj|solutionrelative:soaclient\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B455083-EE5E-4027-AB55-3D87B0E0973D}|SoaClient\\SoaClient.csproj|c:\\users\\khoa\\asp net\\soa_cuoiki\\soaclient\\views\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6B455083-EE5E-4027-AB55-3D87B0E0973D}|SoaClient\\SoaClient.csproj|solutionrelative:soaclient\\views\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B455083-EE5E-4027-AB55-3D87B0E0973D}|SoaClient\\SoaClient.csproj|c:\\users\\khoa\\asp net\\soa_cuoiki\\soaclient\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6B455083-EE5E-4027-AB55-3D87B0E0973D}|SoaClient\\SoaClient.csproj|solutionrelative:soaclient\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B455083-EE5E-4027-AB55-3D87B0E0973D}|SoaClient\\SoaClient.csproj|c:\\users\\khoa\\asp net\\soa_cuoiki\\soaclient\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6B455083-EE5E-4027-AB55-3D87B0E0973D}|SoaClient\\SoaClient.csproj|solutionrelative:soaclient\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B455083-EE5E-4027-AB55-3D87B0E0973D}|SoaClient\\SoaClient.csproj|c:\\users\\khoa\\asp net\\soa_cuoiki\\soaclient\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B455083-EE5E-4027-AB55-3D87B0E0973D}|SoaClient\\SoaClient.csproj|solutionrelative:soaclient\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F6F7033-EF9E-4290-8A2B-18572CFF3AB6}|SOA_Danhmuc\\CategoryService.API\\CategoryService.API.csproj|c:\\users\\khoa\\asp net\\soa_cuoiki\\soa_danhmuc\\categoryservice.api\\controllers\\categorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F6F7033-EF9E-4290-8A2B-18572CFF3AB6}|SOA_Danhmuc\\CategoryService.API\\CategoryService.API.csproj|solutionrelative:soa_danhmuc\\categoryservice.api\\controllers\\categorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{14F1DED2-0864-4CB7-9218-FC1776B97EE9}|SupplierService\\SupplierService\\SOA.SupplierService.API\\SOA.SupplierService.API.csproj|c:\\users\\khoa\\asp net\\soa_cuoiki\\supplierservice\\supplierservice\\soa.supplierservice.api\\controllers\\supplierscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{14F1DED2-0864-4CB7-9218-FC1776B97EE9}|SupplierService\\SupplierService\\SOA.SupplierService.API\\SOA.SupplierService.API.csproj|solutionrelative:supplierservice\\supplierservice\\soa.supplierservice.api\\controllers\\supplierscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{65BAB64B-CCAF-47FE-87A1-40A15324BFD6}|UserManager\\UserManager.Api\\UserManager.Api.csproj|c:\\users\\khoa\\asp net\\soa_cuoiki\\usermanager\\usermanager.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{65BAB64B-CCAF-47FE-87A1-40A15324BFD6}|UserManager\\UserManager.Api\\UserManager.Api.csproj|solutionrelative:usermanager\\usermanager.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{14F1DED2-0864-4CB7-9218-FC1776B97EE9}|SupplierService\\SupplierService\\SOA.SupplierService.API\\SOA.SupplierService.API.csproj|c:\\users\\khoa\\asp net\\soa_cuoiki\\supplierservice\\supplierservice\\soa.supplierservice.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{14F1DED2-0864-4CB7-9218-FC1776B97EE9}|SupplierService\\SupplierService\\SOA.SupplierService.API\\SOA.SupplierService.API.csproj|solutionrelative:supplierservice\\supplierservice\\soa.supplierservice.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80F48880-43A9-47D4-BE2C-6D7E5522B4BF}|SOA_Sanpham\\ProductService.API\\ProductService.API.csproj|c:\\users\\khoa\\asp net\\soa_cuoiki\\soa_sanpham\\productservice.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{80F48880-43A9-47D4-BE2C-6D7E5522B4BF}|SOA_Sanpham\\ProductService.API\\ProductService.API.csproj|solutionrelative:soa_sanpham\\productservice.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C656262-3CA9-468A-8721-B0EE82EB6BE6}|OrderService\\DEMOCK\\SOA.OrderService.API\\SOA.OrderService.API.csproj|c:\\users\\khoa\\asp net\\soa_cuoiki\\orderservice\\demock\\soa.orderservice.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{2C656262-3CA9-468A-8721-B0EE82EB6BE6}|OrderService\\DEMOCK\\SOA.OrderService.API\\SOA.OrderService.API.csproj|solutionrelative:orderservice\\demock\\soa.orderservice.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C656262-3CA9-468A-8721-B0EE82EB6BE6}|OrderService\\DEMOCK\\SOA.OrderService.API\\SOA.OrderService.API.csproj|c:\\users\\khoa\\asp net\\soa_cuoiki\\orderservice\\demock\\soa.orderservice.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{2C656262-3CA9-468A-8721-B0EE82EB6BE6}|OrderService\\DEMOCK\\SOA.OrderService.API\\SOA.OrderService.API.csproj|solutionrelative:orderservice\\demock\\soa.orderservice.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{789E03B4-5712-4B39-98B7-F73E37ED4F6A}|inventoryManager\\InventoryService.Api\\InventoryService.Api.csproj|c:\\users\\khoa\\asp net\\soa_cuoiki\\inventorymanager\\inventoryservice.api\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{789E03B4-5712-4B39-98B7-F73E37ED4F6A}|inventoryManager\\InventoryService.Api\\InventoryService.Api.csproj|solutionrelative:inventorymanager\\inventoryservice.api\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F6F7033-EF9E-4290-8A2B-18572CFF3AB6}|SOA_Danhmuc\\CategoryService.API\\CategoryService.API.csproj|c:\\users\\khoa\\asp net\\soa_cuoiki\\soa_danhmuc\\categoryservice.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F6F7033-EF9E-4290-8A2B-18572CFF3AB6}|SOA_Danhmuc\\CategoryService.API\\CategoryService.API.csproj|solutionrelative:soa_danhmuc\\categoryservice.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1AB04072-F228-43D6-A836-60CFB8EBA49E}|ClassLibrary\\LibrarySOA.Common.csproj|c:\\users\\khoa\\asp net\\soa_cuoiki\\classlibrary\\consulextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1AB04072-F228-43D6-A836-60CFB8EBA49E}|ClassLibrary\\LibrarySOA.Common.csproj|solutionrelative:classlibrary\\consulextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F6F7033-EF9E-4290-8A2B-18572CFF3AB6}|SOA_Danhmuc\\CategoryService.API\\CategoryService.API.csproj|c:\\users\\khoa\\asp net\\soa_cuoiki\\soa_danhmuc\\categoryservice.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{1F6F7033-EF9E-4290-8A2B-18572CFF3AB6}|SOA_Danhmuc\\CategoryService.API\\CategoryService.API.csproj|solutionrelative:soa_danhmuc\\categoryservice.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{04BF11D9-EA2D-4F86-B5DF-82D4077B3FC6}|ApiGateway\\ApiGateway.csproj|c:\\users\\khoa\\asp net\\soa_cuoiki\\apigateway\\handlers\\localhosthandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{04BF11D9-EA2D-4F86-B5DF-82D4077B3FC6}|ApiGateway\\ApiGateway.csproj|solutionrelative:apigateway\\handlers\\localhosthandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{115092BB-0A4B-477D-B691-63CAD9BCB302}|SupplierService\\SupplierService\\SOA.SupplierService.Implementation\\SOA.SupplierService.Implementation.csproj|c:\\users\\khoa\\asp net\\soa_cuoiki\\supplierservice\\supplierservice\\soa.supplierservice.implementation\\supplierservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{115092BB-0A4B-477D-B691-63CAD9BCB302}|SupplierService\\SupplierService\\SOA.SupplierService.Implementation\\SOA.SupplierService.Implementation.csproj|solutionrelative:supplierservice\\supplierservice\\soa.supplierservice.implementation\\supplierservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{14F1DED2-0864-4CB7-9218-FC1776B97EE9}|SupplierService\\SupplierService\\SOA.SupplierService.API\\SOA.SupplierService.API.csproj|c:\\users\\khoa\\asp net\\soa_cuoiki\\supplierservice\\supplierservice\\soa.supplierservice.api\\weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{14F1DED2-0864-4CB7-9218-FC1776B97EE9}|SupplierService\\SupplierService\\SOA.SupplierService.API\\SOA.SupplierService.API.csproj|solutionrelative:supplierservice\\supplierservice\\soa.supplierservice.api\\weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4DBD241-BB49-4AF0-8278-51FF32D7D72A}|UserManager\\UserManager.Contract\\UserManager.Contract.csproj|c:\\users\\khoa\\asp net\\soa_cuoiki\\usermanager\\usermanager.contract\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C4DBD241-BB49-4AF0-8278-51FF32D7D72A}|UserManager\\UserManager.Contract\\UserManager.Contract.csproj|solutionrelative:usermanager\\usermanager.contract\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4DBD241-BB49-4AF0-8278-51FF32D7D72A}|UserManager\\UserManager.Contract\\UserManager.Contract.csproj|c:\\users\\khoa\\asp net\\soa_cuoiki\\usermanager\\usermanager.contract\\models\\registerrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C4DBD241-BB49-4AF0-8278-51FF32D7D72A}|UserManager\\UserManager.Contract\\UserManager.Contract.csproj|solutionrelative:usermanager\\usermanager.contract\\models\\registerrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4DBD241-BB49-4AF0-8278-51FF32D7D72A}|UserManager\\UserManager.Contract\\UserManager.Contract.csproj|c:\\users\\khoa\\asp net\\soa_cuoiki\\usermanager\\usermanager.contract\\models\\loginrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C4DBD241-BB49-4AF0-8278-51FF32D7D72A}|UserManager\\UserManager.Contract\\UserManager.Contract.csproj|solutionrelative:usermanager\\usermanager.contract\\models\\loginrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2CEFA1E5-5668-4347-95CD-C81E14E8A2F5}|inventoryManager\\InventoryService.Contract\\InventoryService.Contract.csproj|c:\\users\\khoa\\asp net\\soa_cuoiki\\inventorymanager\\inventoryservice.contract\\models\\productdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2CEFA1E5-5668-4347-95CD-C81E14E8A2F5}|inventoryManager\\InventoryService.Contract\\InventoryService.Contract.csproj|solutionrelative:inventorymanager\\inventoryservice.contract\\models\\productdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ACD616C0-A8E4-4C60-9555-6BDBA98F32D5}|inventoryManager\\InventoryService.Implement\\InventoryService.Implement.csproj|c:\\users\\khoa\\asp net\\soa_cuoiki\\inventorymanager\\inventoryservice.implement\\services\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ACD616C0-A8E4-4C60-9555-6BDBA98F32D5}|inventoryManager\\InventoryService.Implement\\InventoryService.Implement.csproj|solutionrelative:inventorymanager\\inventoryservice.implement\\services\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{32BA9D68-6D05-4C5E-8B5A-C3B52C4883EA}|SOA_Danhmuc\\CategoryService.Contract\\CategoryService.Contract.csproj|c:\\users\\khoa\\asp net\\soa_cuoiki\\soa_danhmuc\\categoryservice.contract\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{32BA9D68-6D05-4C5E-8B5A-C3B52C4883EA}|SOA_Danhmuc\\CategoryService.Contract\\CategoryService.Contract.csproj|solutionrelative:soa_danhmuc\\categoryservice.contract\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B894491-5157-44C4-A61B-98F151391C40}|SOA_Danhmuc\\CategoryService.Implement\\CategoryService.Implement.csproj|c:\\users\\khoa\\asp net\\soa_cuoiki\\soa_danhmuc\\categoryservice.implement\\services\\categoryserviceimpl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5B894491-5157-44C4-A61B-98F151391C40}|SOA_Danhmuc\\CategoryService.Implement\\CategoryService.Implement.csproj|solutionrelative:soa_danhmuc\\categoryservice.implement\\services\\categoryserviceimpl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F6F7033-EF9E-4290-8A2B-18572CFF3AB6}|SOA_Danhmuc\\CategoryService.API\\CategoryService.API.csproj|c:\\users\\khoa\\asp net\\soa_cuoiki\\soa_danhmuc\\categoryservice.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{1F6F7033-EF9E-4290-8A2B-18572CFF3AB6}|SOA_Danhmuc\\CategoryService.API\\CategoryService.API.csproj|solutionrelative:soa_danhmuc\\categoryservice.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{789E03B4-5712-4B39-98B7-F73E37ED4F6A}|inventoryManager\\InventoryService.Api\\InventoryService.Api.csproj|c:\\users\\khoa\\asp net\\soa_cuoiki\\inventorymanager\\inventoryservice.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{789E03B4-5712-4B39-98B7-F73E37ED4F6A}|inventoryManager\\InventoryService.Api\\InventoryService.Api.csproj|solutionrelative:inventorymanager\\inventoryservice.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{789E03B4-5712-4B39-98B7-F73E37ED4F6A}|inventoryManager\\InventoryService.Api\\InventoryService.Api.csproj|c:\\users\\khoa\\asp net\\soa_cuoiki\\inventorymanager\\inventoryservice.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{789E03B4-5712-4B39-98B7-F73E37ED4F6A}|inventoryManager\\InventoryService.Api\\InventoryService.Api.csproj|solutionrelative:inventorymanager\\inventoryservice.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B455083-EE5E-4027-AB55-3D87B0E0973D}|SoaClient\\SoaClient.csproj|c:\\users\\khoa\\asp net\\soa_cuoiki\\soaclient\\views\\product\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6B455083-EE5E-4027-AB55-3D87B0E0973D}|SoaClient\\SoaClient.csproj|solutionrelative:soaclient\\views\\product\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/ProductDb/True/SqlTable/dbo.Products.sql||{0058A1F7-65F3-4DB9-B3D0-CA7E64DD73CD}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B455083-EE5E-4027-AB55-3D87B0E0973D}|SoaClient\\SoaClient.csproj|c:\\users\\khoa\\asp net\\soa_cuoiki\\soaclient\\views\\product\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6B455083-EE5E-4027-AB55-3D87B0E0973D}|SoaClient\\SoaClient.csproj|solutionrelative:soaclient\\views\\product\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B455083-EE5E-4027-AB55-3D87B0E0973D}|SoaClient\\SoaClient.csproj|c:\\users\\khoa\\asp net\\soa_cuoiki\\soaclient\\views\\inventory\\stockin.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6B455083-EE5E-4027-AB55-3D87B0E0973D}|SoaClient\\SoaClient.csproj|solutionrelative:soaclient\\views\\inventory\\stockin.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 9,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{74946827-37a0-11d2-a273-00c04f8ef4ff}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\Khoa\\ASP NET\\SOA_CUOIKI\\SoaClient\\Views\\Order\\Create.cshtml",
+              "RelativeDocumentMoniker": "SoaClient\\Views\\Order\\Create.cshtml",
+              "ToolTip": "C:\\Users\\Khoa\\ASP NET\\SOA_CUOIKI\\SoaClient\\Views\\Order\\Create.cshtml",
+              "RelativeToolTip": "SoaClient\\Views\\Order\\Create.cshtml",
+              "ViewState": "AgIAAIoAAAAAAAAAAAAAAJwAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-07T07:17:21.233Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "OrderService.cs",
+              "DocumentMoniker": "C:\\Users\\Khoa\\ASP NET\\SOA_CUOIKI\\OrderService\\DEMOCK\\SOA.OrderService.Implementation\\OrderService.cs",
+              "RelativeDocumentMoniker": "OrderService\\DEMOCK\\SOA.OrderService.Implementation\\OrderService.cs",
+              "ToolTip": "C:\\Users\\Khoa\\ASP NET\\SOA_CUOIKI\\OrderService\\DEMOCK\\SOA.OrderService.Implementation\\OrderService.cs",
+              "RelativeToolTip": "OrderService\\DEMOCK\\SOA.OrderService.Implementation\\OrderService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADEAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T08:25:05.216Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "IProductService.cs",
+              "DocumentMoniker": "C:\\Users\\Khoa\\ASP NET\\SOA_CUOIKI\\SOA_Sanpham\\ProductService.Contract\\Interfaces\\IProductService.cs",
+              "RelativeDocumentMoniker": "SOA_Sanpham\\ProductService.Contract\\Interfaces\\IProductService.cs",
+              "ToolTip": "C:\\Users\\Khoa\\ASP NET\\SOA_CUOIKI\\SOA_Sanpham\\ProductService.Contract\\Interfaces\\IProductService.cs",
+              "RelativeToolTip": "SOA_Sanpham\\ProductService.Contract\\Interfaces\\IProductService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-10T01:19:13.548Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Order.cs",
+              "DocumentMoniker": "C:\\Users\\Khoa\\ASP NET\\SOA_CUOIKI\\OrderService\\DEMOCK\\SOA.OrderService.Contracts\\Models\\Order.cs",
+              "RelativeDocumentMoniker": "OrderService\\DEMOCK\\SOA.OrderService.Contracts\\Models\\Order.cs",
+              "ToolTip": "C:\\Users\\Khoa\\ASP NET\\SOA_CUOIKI\\OrderService\\DEMOCK\\SOA.OrderService.Contracts\\Models\\Order.cs",
+              "RelativeToolTip": "OrderService\\DEMOCK\\SOA.OrderService.Contracts\\Models\\Order.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-07T09:03:01.833Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Khoa\\ASP NET\\SOA_CUOIKI\\SoaClient\\Views\\Order\\Index.cshtml",
+              "RelativeDocumentMoniker": "SoaClient\\Views\\Order\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Khoa\\ASP NET\\SOA_CUOIKI\\SoaClient\\Views\\Order\\Index.cshtml",
+              "RelativeToolTip": "SoaClient\\Views\\Order\\Index.cshtml",
+              "ViewState": "AgIAAD0AAAAAAAAAAAAkwFgAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-07T07:18:01.986Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "OrderController.cs",
+              "DocumentMoniker": "C:\\Users\\Khoa\\ASP NET\\SOA_CUOIKI\\SoaClient\\Controllers\\OrderController.cs",
+              "RelativeDocumentMoniker": "SoaClient\\Controllers\\OrderController.cs",
+              "ToolTip": "C:\\Users\\Khoa\\ASP NET\\SOA_CUOIKI\\SoaClient\\Controllers\\OrderController.cs",
+              "RelativeToolTip": "SoaClient\\Controllers\\OrderController.cs",
+              "ViewState": "AgIAAHgAAAAAAAAAAAAAALUAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-07T07:12:31.758Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "OrderViewModels.cs",
+              "DocumentMoniker": "C:\\Users\\Khoa\\ASP NET\\SOA_CUOIKI\\SoaClient\\Models\\OrderViewModels.cs",
+              "RelativeDocumentMoniker": "SoaClient\\Models\\OrderViewModels.cs",
+              "ToolTip": "C:\\Users\\Khoa\\ASP NET\\SOA_CUOIKI\\SoaClient\\Models\\OrderViewModels.cs",
+              "RelativeToolTip": "SoaClient\\Models\\OrderViewModels.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-07T07:11:35.9Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Khoa\\ASP NET\\SOA_CUOIKI\\SoaClient\\Views\\Category\\Index.cshtml",
+              "RelativeDocumentMoniker": "SoaClient\\Views\\Category\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Khoa\\ASP NET\\SOA_CUOIKI\\SoaClient\\Views\\Category\\Index.cshtml",
+              "RelativeToolTip": "SoaClient\\Views\\Category\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-06T08:28:28.716Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ProductViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Khoa\\ASP NET\\SOA_CUOIKI\\SoaClient\\Models\\ProductViewModel.cs",
+              "RelativeDocumentMoniker": "SoaClient\\Models\\ProductViewModel.cs",
+              "ToolTip": "C:\\Users\\Khoa\\ASP NET\\SOA_CUOIKI\\SoaClient\\Models\\ProductViewModel.cs",
+              "RelativeToolTip": "SoaClient\\Models\\ProductViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-06T08:44:26.522Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "OrdersController.cs",
+              "DocumentMoniker": "C:\\Users\\Khoa\\ASP NET\\SOA_CUOIKI\\OrderService\\DEMOCK\\SOA.OrderService.API\\Controllers\\OrdersController.cs",
+              "RelativeDocumentMoniker": "OrderService\\DEMOCK\\SOA.OrderService.API\\Controllers\\OrdersController.cs",
+              "ToolTip": "C:\\Users\\Khoa\\ASP NET\\SOA_CUOIKI\\OrderService\\DEMOCK\\SOA.OrderService.API\\Controllers\\OrdersController.cs",
+              "RelativeToolTip": "OrderService\\DEMOCK\\SOA.OrderService.API\\Controllers\\OrdersController.cs",
+              "ViewState": "AgIAACoAAAAAAAAAAAAAADoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-07T09:36:28.598Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "C:\\Users\\Khoa\\ASP NET\\SOA_CUOIKI\\SoaClient\\Views\\Account\\Login.cshtml",
+              "RelativeDocumentMoniker": "SoaClient\\Views\\Account\\Login.cshtml",
+              "ToolTip": "C:\\Users\\Khoa\\ASP NET\\SOA_CUOIKI\\SoaClient\\Views\\Account\\Login.cshtml",
+              "RelativeToolTip": "SoaClient\\Views\\Account\\Login.cshtml",
+              "ViewState": "AgIAABsAAAAAAAAAAAAAADAAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-06T08:24:24.487Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ProductController.cs",
+              "DocumentMoniker": "C:\\Users\\Khoa\\ASP NET\\SOA_CUOIKI\\SOA_Sanpham\\ProductService.API\\Controllers\\ProductController.cs",
+              "RelativeDocumentMoniker": "SOA_Sanpham\\ProductService.API\\Controllers\\ProductController.cs",
+              "ToolTip": "C:\\Users\\Khoa\\ASP NET\\SOA_CUOIKI\\SOA_Sanpham\\ProductService.API\\Controllers\\ProductController.cs",
+              "RelativeToolTip": "SOA_Sanpham\\ProductService.API\\Controllers\\ProductController.cs",
+              "ViewState": "AgIAACwAAAAAAAAAAAAUwD0AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-06T08:48:22.313Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\Khoa\\ASP NET\\SOA_CUOIKI\\SoaClient\\Views\\Supplier\\Edit.cshtml",
+              "RelativeDocumentMoniker": "SoaClient\\Views\\Supplier\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\Khoa\\ASP NET\\SOA_CUOIKI\\SoaClient\\Views\\Supplier\\Edit.cshtml",
+              "RelativeToolTip": "SoaClient\\Views\\Supplier\\Edit.cshtml",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAYwC0AAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-06T08:34:43.769Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\Khoa\\ASP NET\\SOA_CUOIKI\\SoaClient\\Views\\Supplier\\Create.cshtml",
+              "RelativeDocumentMoniker": "SoaClient\\Views\\Supplier\\Create.cshtml",
+              "ToolTip": "C:\\Users\\Khoa\\ASP NET\\SOA_CUOIKI\\SoaClient\\Views\\Supplier\\Create.cshtml",
+              "RelativeToolTip": "SoaClient\\Views\\Supplier\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACwAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-06T08:34:08.019Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "SupplierController.cs",
+              "DocumentMoniker": "C:\\Users\\Khoa\\ASP NET\\SOA_CUOIKI\\SoaClient\\Controllers\\SupplierController.cs",
+              "RelativeDocumentMoniker": "SoaClient\\Controllers\\SupplierController.cs",
+              "ToolTip": "C:\\Users\\Khoa\\ASP NET\\SOA_CUOIKI\\SoaClient\\Controllers\\SupplierController.cs",
+              "RelativeToolTip": "SoaClient\\Controllers\\SupplierController.cs",
+              "ViewState": "AgIAAGwAAAAAAAAAAAAAAFEAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-06T08:32:58.17Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\Khoa\\ASP NET\\SOA_CUOIKI\\SOA_Sanpham\\ProductService.Contract\\Models\\Product.cs",
+              "RelativeDocumentMoniker": "SOA_Sanpham\\ProductService.Contract\\Models\\Product.cs",
+              "ToolTip": "C:\\Users\\Khoa\\ASP NET\\SOA_CUOIKI\\SOA_Sanpham\\ProductService.Contract\\Models\\Product.cs",
+              "RelativeToolTip": "SOA_Sanpham\\ProductService.Contract\\Models\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-07T08:10:17.184Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "ProductServiceImpl.cs",
+              "DocumentMoniker": "C:\\Users\\Khoa\\ASP NET\\SOA_CUOIKI\\SOA_Sanpham\\ProductService.Implement\\Services\\ProductServiceImpl.cs",
+              "RelativeDocumentMoniker": "SOA_Sanpham\\ProductService.Implement\\Services\\ProductServiceImpl.cs",
+              "ToolTip": "C:\\Users\\Khoa\\ASP NET\\SOA_CUOIKI\\SOA_Sanpham\\ProductService.Implement\\Services\\ProductServiceImpl.cs",
+              "RelativeToolTip": "SOA_Sanpham\\ProductService.Implement\\Services\\ProductServiceImpl.cs",
+              "ViewState": "AgIAAF0AAAAAAAAAAAAAAGwAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-07T07:55:09.001Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\Khoa\\ASP NET\\SOA_CUOIKI\\SoaClient\\Views\\Product\\Create.cshtml",
+              "RelativeDocumentMoniker": "SoaClient\\Views\\Product\\Create.cshtml",
+              "ToolTip": "C:\\Users\\Khoa\\ASP NET\\SOA_CUOIKI\\SoaClient\\Views\\Product\\Create.cshtml",
+              "RelativeToolTip": "SoaClient\\Views\\Product\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-06T08:46:59.899Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\Khoa\\ASP NET\\SOA_CUOIKI\\SoaClient\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "SoaClient\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\Khoa\\ASP NET\\SOA_CUOIKI\\SoaClient\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "SoaClient\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAEsAAAAAAAAAAAAAAEMAAAB0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-06T08:30:03.464Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Khoa\\ASP NET\\SOA_CUOIKI\\SOA_Sanpham\\ProductService.API\\Program.cs",
+              "RelativeDocumentMoniker": "SOA_Sanpham\\ProductService.API\\Program.cs",
+              "ToolTip": "C:\\Users\\Khoa\\ASP NET\\SOA_CUOIKI\\SOA_Sanpham\\ProductService.API\\Program.cs",
+              "RelativeToolTip": "SOA_Sanpham\\ProductService.API\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-10T00:01:37.104Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Khoa\\ASP NET\\SOA_CUOIKI\\SOA_Sanpham\\ProductService.API\\appsettings.json",
+              "RelativeDocumentMoniker": "SOA_Sanpham\\ProductService.API\\appsettings.json",
+              "ToolTip": "C:\\Users\\Khoa\\ASP NET\\SOA_CUOIKI\\SOA_Sanpham\\ProductService.API\\appsettings.json",
+              "RelativeToolTip": "SOA_Sanpham\\ProductService.API\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-01-10T00:01:53.394Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "ProductController.cs",
+              "DocumentMoniker": "C:\\Users\\Khoa\\ASP NET\\SOA_CUOIKI\\SoaClient\\Controllers\\ProductController.cs",
+              "RelativeDocumentMoniker": "SoaClient\\Controllers\\ProductController.cs",
+              "ToolTip": "C:\\Users\\Khoa\\ASP NET\\SOA_CUOIKI\\SoaClient\\Controllers\\ProductController.cs",
+              "RelativeToolTip": "SoaClient\\Controllers\\ProductController.cs",
+              "ViewState": "AgIAAFkAAAAAAAAAAAA0wGMAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-06T08:45:34.978Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "IOrderService.cs",
+              "DocumentMoniker": "C:\\Users\\Khoa\\ASP NET\\SOA_CUOIKI\\OrderService\\DEMOCK\\SOA.OrderService.Contracts\\IOrderService.cs",
+              "RelativeDocumentMoniker": "OrderService\\DEMOCK\\SOA.OrderService.Contracts\\IOrderService.cs",
+              "ToolTip": "C:\\Users\\Khoa\\ASP NET\\SOA_CUOIKI\\OrderService\\DEMOCK\\SOA.OrderService.Contracts\\IOrderService.cs",
+              "RelativeToolTip": "OrderService\\DEMOCK\\SOA.OrderService.Contracts\\IOrderService.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAkwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-07T09:02:57.089Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Khoa\\ASP NET\\SOA_CUOIKI\\SoaClient\\Views\\Supplier\\Index.cshtml",
+              "RelativeDocumentMoniker": "SoaClient\\Views\\Supplier\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Khoa\\ASP NET\\SOA_CUOIKI\\SoaClient\\Views\\Supplier\\Index.cshtml",
+              "RelativeToolTip": "SoaClient\\Views\\Supplier\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-06T08:33:39.044Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "InventoryController.cs",
+              "DocumentMoniker": "C:\\Users\\Khoa\\ASP NET\\SOA_CUOIKI\\SoaClient\\Controllers\\InventoryController.cs",
+              "RelativeDocumentMoniker": "SoaClient\\Controllers\\InventoryController.cs",
+              "ToolTip": "C:\\Users\\Khoa\\ASP NET\\SOA_CUOIKI\\SoaClient\\Controllers\\InventoryController.cs",
+              "RelativeToolTip": "SoaClient\\Controllers\\InventoryController.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAuwDAAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-07T06:56:18.736Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "SupplierViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Khoa\\ASP NET\\SOA_CUOIKI\\SoaClient\\Models\\SupplierViewModel.cs",
+              "RelativeDocumentMoniker": "SoaClient\\Models\\SupplierViewModel.cs",
+              "ToolTip": "C:\\Users\\Khoa\\ASP NET\\SOA_CUOIKI\\SoaClient\\Models\\SupplierViewModel.cs",
+              "RelativeToolTip": "SoaClient\\Models\\SupplierViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-06T08:32:01.978Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "InventoryViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Khoa\\ASP NET\\SOA_CUOIKI\\SoaClient\\Models\\InventoryViewModel.cs",
+              "RelativeDocumentMoniker": "SoaClient\\Models\\InventoryViewModel.cs",
+              "ToolTip": "C:\\Users\\Khoa\\ASP NET\\SOA_CUOIKI\\SoaClient\\Models\\InventoryViewModel.cs",
+              "RelativeToolTip": "SoaClient\\Models\\InventoryViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-07T06:55:34.303Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "CategoryController.cs",
+              "DocumentMoniker": "C:\\Users\\Khoa\\ASP NET\\SOA_CUOIKI\\SoaClient\\Controllers\\CategoryController.cs",
+              "RelativeDocumentMoniker": "SoaClient\\Controllers\\CategoryController.cs",
+              "ToolTip": "C:\\Users\\Khoa\\ASP NET\\SOA_CUOIKI\\SoaClient\\Controllers\\CategoryController.cs",
+              "RelativeToolTip": "SoaClient\\Controllers\\CategoryController.cs",
+              "ViewState": "AgIAAD4AAAAAAAAAAAAUwFEAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-06T08:27:52.286Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\Khoa\\ASP NET\\SOA_CUOIKI\\SoaClient\\Views\\Category\\Edit.cshtml",
+              "RelativeDocumentMoniker": "SoaClient\\Views\\Category\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\Khoa\\ASP NET\\SOA_CUOIKI\\SoaClient\\Views\\Category\\Edit.cshtml",
+              "RelativeToolTip": "SoaClient\\Views\\Category\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAYwCQAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-06T08:29:34.293Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "_ValidationScriptsPartial.cshtml",
+              "DocumentMoniker": "C:\\Users\\Khoa\\ASP NET\\SOA_CUOIKI\\SoaClient\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "RelativeDocumentMoniker": "SoaClient\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "ToolTip": "C:\\Users\\Khoa\\ASP NET\\SOA_CUOIKI\\SoaClient\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "RelativeToolTip": "SoaClient\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-09T08:21:27.143Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\Khoa\\ASP NET\\SOA_CUOIKI\\SoaClient\\Views\\Category\\Create.cshtml",
+              "RelativeDocumentMoniker": "SoaClient\\Views\\Category\\Create.cshtml",
+              "ToolTip": "C:\\Users\\Khoa\\ASP NET\\SOA_CUOIKI\\SoaClient\\Views\\Category\\Create.cshtml",
+              "RelativeToolTip": "SoaClient\\Views\\Category\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-06T08:29:08.48Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "CategoryViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Khoa\\ASP NET\\SOA_CUOIKI\\SoaClient\\Models\\CategoryViewModel.cs",
+              "RelativeDocumentMoniker": "SoaClient\\Models\\CategoryViewModel.cs",
+              "ToolTip": "C:\\Users\\Khoa\\ASP NET\\SOA_CUOIKI\\SoaClient\\Models\\CategoryViewModel.cs",
+              "RelativeToolTip": "SoaClient\\Models\\CategoryViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-06T08:27:21.421Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Khoa\\ASP NET\\SOA_CUOIKI\\SoaClient\\Program.cs",
+              "RelativeDocumentMoniker": "SoaClient\\Program.cs",
+              "ToolTip": "C:\\Users\\Khoa\\ASP NET\\SOA_CUOIKI\\SoaClient\\Program.cs",
+              "RelativeToolTip": "SoaClient\\Program.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-06T08:22:55.327Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "C:\\Users\\Khoa\\ASP NET\\SOA_CUOIKI\\SoaClient\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "SoaClient\\Controllers\\AccountController.cs",
+              "ToolTip": "C:\\Users\\Khoa\\ASP NET\\SOA_CUOIKI\\SoaClient\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "SoaClient\\Controllers\\AccountController.cs",
+              "ViewState": "AgIAAFoAAAAAAAAAAAAuwGwAAABLAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-06T08:23:49.273Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Users\\Khoa\\ASP NET\\SOA_CUOIKI\\UserManager\\UserManager.Api\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "UserManager\\UserManager.Api\\Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Users\\Khoa\\ASP NET\\SOA_CUOIKI\\UserManager\\UserManager.Api\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "UserManager\\UserManager.Api\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAuwCIAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T08:51:56.121Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "AuthService.cs",
+              "DocumentMoniker": "C:\\Users\\Khoa\\ASP NET\\SOA_CUOIKI\\UserManager\\UserManager.Implement\\Services\\AuthService.cs",
+              "RelativeDocumentMoniker": "UserManager\\UserManager.Implement\\Services\\AuthService.cs",
+              "ToolTip": "C:\\Users\\Khoa\\ASP NET\\SOA_CUOIKI\\UserManager\\UserManager.Implement\\Services\\AuthService.cs",
+              "RelativeToolTip": "UserManager\\UserManager.Implement\\Services\\AuthService.cs",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAAAD0AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-07T07:54:22.46Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Khoa\\ASP NET\\SOA_CUOIKI\\UserManager\\UserManager.Api\\appsettings.json",
+              "RelativeDocumentMoniker": "UserManager\\UserManager.Api\\appsettings.json",
+              "ToolTip": "C:\\Users\\Khoa\\ASP NET\\SOA_CUOIKI\\UserManager\\UserManager.Api\\appsettings.json",
+              "RelativeToolTip": "UserManager\\UserManager.Api\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-01-08T10:34:38.616Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Khoa\\ASP NET\\SOA_CUOIKI\\UserManager\\UserManager.Api\\Program.cs",
+              "RelativeDocumentMoniker": "UserManager\\UserManager.Api\\Program.cs",
+              "ToolTip": "C:\\Users\\Khoa\\ASP NET\\SOA_CUOIKI\\UserManager\\UserManager.Api\\Program.cs",
+              "RelativeToolTip": "UserManager\\UserManager.Api\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T09:35:30.306Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Khoa\\ASP NET\\SOA_CUOIKI\\ApiGateway\\Program.cs",
+              "RelativeDocumentMoniker": "ApiGateway\\Program.cs",
+              "ToolTip": "C:\\Users\\Khoa\\ASP NET\\SOA_CUOIKI\\ApiGateway\\Program.cs",
+              "RelativeToolTip": "ApiGateway\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T08:53:53.341Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\Khoa\\ASP NET\\SOA_CUOIKI\\ApiGateway\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "ApiGateway\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\Khoa\\ASP NET\\SOA_CUOIKI\\ApiGateway\\Properties\\launchSettings.json",
+              "RelativeToolTip": "ApiGateway\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABUAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-07T07:36:18.332Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Khoa\\ASP NET\\SOA_CUOIKI\\ApiGateway\\appsettings.json",
+              "RelativeDocumentMoniker": "ApiGateway\\appsettings.json",
+              "ToolTip": "C:\\Users\\Khoa\\ASP NET\\SOA_CUOIKI\\ApiGateway\\appsettings.json",
+              "RelativeToolTip": "ApiGateway\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-01-08T08:53:49.76Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "ocelot.json",
+              "DocumentMoniker": "C:\\Users\\Khoa\\ASP NET\\SOA_CUOIKI\\ApiGateway\\ocelot.json",
+              "RelativeDocumentMoniker": "ApiGateway\\ocelot.json",
+              "ToolTip": "C:\\Users\\Khoa\\ASP NET\\SOA_CUOIKI\\ApiGateway\\ocelot.json",
+              "RelativeToolTip": "ApiGateway\\ocelot.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-06T08:37:10.14Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "C:\\Users\\Khoa\\ASP NET\\SOA_CUOIKI\\ApiGateway\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "ApiGateway\\appsettings.Development.json",
+              "ToolTip": "C:\\Users\\Khoa\\ASP NET\\SOA_CUOIKI\\ApiGateway\\appsettings.Development.json",
+              "RelativeToolTip": "ApiGateway\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-01-09T07:36:40.093Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "C:\\Users\\Khoa\\ASP NET\\SOA_CUOIKI\\SoaClient\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "SoaClient\\appsettings.Development.json",
+              "ToolTip": "C:\\Users\\Khoa\\ASP NET\\SOA_CUOIKI\\SoaClient\\appsettings.Development.json",
+              "RelativeToolTip": "SoaClient\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-01-09T07:16:31.94Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\Khoa\\ASP NET\\SOA_CUOIKI\\SoaClient\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "SoaClient\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\Khoa\\ASP NET\\SOA_CUOIKI\\SoaClient\\Properties\\launchSettings.json",
+              "RelativeToolTip": "SoaClient\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-01-08T10:30:17.141Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "AuthModels.cs",
+              "DocumentMoniker": "C:\\Users\\Khoa\\ASP NET\\SOA_CUOIKI\\SoaClient\\Models\\AuthModels.cs",
+              "RelativeDocumentMoniker": "SoaClient\\Models\\AuthModels.cs",
+              "ToolTip": "C:\\Users\\Khoa\\ASP NET\\SOA_CUOIKI\\SoaClient\\Models\\AuthModels.cs",
+              "RelativeToolTip": "SoaClient\\Models\\AuthModels.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAuwBwAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-06T08:23:19.406Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Khoa\\ASP NET\\SOA_CUOIKI\\SoaClient\\appsettings.json",
+              "RelativeDocumentMoniker": "SoaClient\\appsettings.json",
+              "ToolTip": "C:\\Users\\Khoa\\ASP NET\\SOA_CUOIKI\\SoaClient\\appsettings.json",
+              "RelativeToolTip": "SoaClient\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-06T08:22:30.039Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "Register.cshtml",
+              "DocumentMoniker": "C:\\Users\\Khoa\\ASP NET\\SOA_CUOIKI\\SoaClient\\Views\\Account\\Register.cshtml",
+              "RelativeDocumentMoniker": "SoaClient\\Views\\Account\\Register.cshtml",
+              "ToolTip": "C:\\Users\\Khoa\\ASP NET\\SOA_CUOIKI\\SoaClient\\Views\\Account\\Register.cshtml",
+              "RelativeToolTip": "SoaClient\\Views\\Account\\Register.cshtml",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAABwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-06T08:25:57.654Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "Privacy.cshtml",
+              "DocumentMoniker": "C:\\Users\\Khoa\\ASP NET\\SOA_CUOIKI\\SoaClient\\Views\\Home\\Privacy.cshtml",
+              "RelativeDocumentMoniker": "SoaClient\\Views\\Home\\Privacy.cshtml",
+              "ToolTip": "C:\\Users\\Khoa\\ASP NET\\SOA_CUOIKI\\SoaClient\\Views\\Home\\Privacy.cshtml",
+              "RelativeToolTip": "SoaClient\\Views\\Home\\Privacy.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-09T06:41:48.003Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Khoa\\ASP NET\\SOA_CUOIKI\\SoaClient\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "SoaClient\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Khoa\\ASP NET\\SOA_CUOIKI\\SoaClient\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "SoaClient\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-09T06:41:46.495Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "ErrorViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Khoa\\ASP NET\\SOA_CUOIKI\\SoaClient\\Models\\ErrorViewModel.cs",
+              "RelativeDocumentMoniker": "SoaClient\\Models\\ErrorViewModel.cs",
+              "ToolTip": "C:\\Users\\Khoa\\ASP NET\\SOA_CUOIKI\\SoaClient\\Models\\ErrorViewModel.cs",
+              "RelativeToolTip": "SoaClient\\Models\\ErrorViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-06T08:42:00.73Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "CategoryController.cs",
+              "DocumentMoniker": "C:\\Users\\Khoa\\ASP NET\\SOA_CUOIKI\\SOA_Danhmuc\\CategoryService.API\\Controllers\\CategoryController.cs",
+              "RelativeDocumentMoniker": "SOA_Danhmuc\\CategoryService.API\\Controllers\\CategoryController.cs",
+              "ToolTip": "C:\\Users\\Khoa\\ASP NET\\SOA_CUOIKI\\SOA_Danhmuc\\CategoryService.API\\Controllers\\CategoryController.cs",
+              "RelativeToolTip": "SOA_Danhmuc\\CategoryService.API\\Controllers\\CategoryController.cs",
+              "ViewState": "AgIAADoAAAAAAAAAAAAkwDkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T06:14:00.437Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "SuppliersController.cs",
+              "DocumentMoniker": "C:\\Users\\Khoa\\ASP NET\\SOA_CUOIKI\\SupplierService\\SupplierService\\SOA.SupplierService.API\\Controllers\\SuppliersController.cs",
+              "RelativeDocumentMoniker": "SupplierService\\SupplierService\\SOA.SupplierService.API\\Controllers\\SuppliersController.cs",
+              "ToolTip": "C:\\Users\\Khoa\\ASP NET\\SOA_CUOIKI\\SupplierService\\SupplierService\\SOA.SupplierService.API\\Controllers\\SuppliersController.cs",
+              "RelativeToolTip": "SupplierService\\SupplierService\\SOA.SupplierService.API\\Controllers\\SuppliersController.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAuwCsAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T06:24:05.024Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\Khoa\\ASP NET\\SOA_CUOIKI\\UserManager\\UserManager.Api\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "UserManager\\UserManager.Api\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\Khoa\\ASP NET\\SOA_CUOIKI\\UserManager\\UserManager.Api\\Properties\\launchSettings.json",
+              "RelativeToolTip": "UserManager\\UserManager.Api\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAowB0AAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-07T07:36:07.213Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\Khoa\\ASP NET\\SOA_CUOIKI\\SupplierService\\SupplierService\\SOA.SupplierService.API\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "SupplierService\\SupplierService\\SOA.SupplierService.API\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\Khoa\\ASP NET\\SOA_CUOIKI\\SupplierService\\SupplierService\\SOA.SupplierService.API\\Properties\\launchSettings.json",
+              "RelativeToolTip": "SupplierService\\SupplierService\\SOA.SupplierService.API\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABgAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-07T07:35:54.858Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\Khoa\\ASP NET\\SOA_CUOIKI\\SOA_Sanpham\\ProductService.API\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "SOA_Sanpham\\ProductService.API\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\Khoa\\ASP NET\\SOA_CUOIKI\\SOA_Sanpham\\ProductService.API\\Properties\\launchSettings.json",
+              "RelativeToolTip": "SOA_Sanpham\\ProductService.API\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABMAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-07T07:35:43.743Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\Khoa\\ASP NET\\SOA_CUOIKI\\OrderService\\DEMOCK\\SOA.OrderService.API\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "OrderService\\DEMOCK\\SOA.OrderService.API\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\Khoa\\ASP NET\\SOA_CUOIKI\\OrderService\\DEMOCK\\SOA.OrderService.API\\Properties\\launchSettings.json",
+              "RelativeToolTip": "OrderService\\DEMOCK\\SOA.OrderService.API\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABkAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-07T07:35:32.833Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Khoa\\ASP NET\\SOA_CUOIKI\\OrderService\\DEMOCK\\SOA.OrderService.API\\appsettings.json",
+              "RelativeDocumentMoniker": "OrderService\\DEMOCK\\SOA.OrderService.API\\appsettings.json",
+              "ToolTip": "C:\\Users\\Khoa\\ASP NET\\SOA_CUOIKI\\OrderService\\DEMOCK\\SOA.OrderService.API\\appsettings.json",
+              "RelativeToolTip": "OrderService\\DEMOCK\\SOA.OrderService.API\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-01-08T08:27:49.596Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "ProductController.cs",
+              "DocumentMoniker": "C:\\Users\\Khoa\\ASP NET\\SOA_CUOIKI\\inventoryManager\\InventoryService.Api\\Controllers\\ProductController.cs",
+              "RelativeDocumentMoniker": "inventoryManager\\InventoryService.Api\\Controllers\\ProductController.cs",
+              "ToolTip": "C:\\Users\\Khoa\\ASP NET\\SOA_CUOIKI\\inventoryManager\\InventoryService.Api\\Controllers\\ProductController.cs",
+              "RelativeToolTip": "inventoryManager\\InventoryService.Api\\Controllers\\ProductController.cs",
+              "ViewState": "AgIAACkAAAAAAAAAAAAUwFAAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T07:27:39.962Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 59,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Khoa\\ASP NET\\SOA_CUOIKI\\SOA_Danhmuc\\CategoryService.API\\Program.cs",
+              "RelativeDocumentMoniker": "SOA_Danhmuc\\CategoryService.API\\Program.cs",
+              "ToolTip": "C:\\Users\\Khoa\\ASP NET\\SOA_CUOIKI\\SOA_Danhmuc\\CategoryService.API\\Program.cs",
+              "RelativeToolTip": "SOA_Danhmuc\\CategoryService.API\\Program.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-07T07:28:05.849Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 60,
+              "Title": "ConsulExtensions.cs",
+              "DocumentMoniker": "C:\\Users\\Khoa\\ASP NET\\SOA_CUOIKI\\ClassLibrary\\ConsulExtensions.cs",
+              "RelativeDocumentMoniker": "ClassLibrary\\ConsulExtensions.cs",
+              "ToolTip": "C:\\Users\\Khoa\\ASP NET\\SOA_CUOIKI\\ClassLibrary\\ConsulExtensions.cs",
+              "RelativeToolTip": "ClassLibrary\\ConsulExtensions.cs",
+              "ViewState": "AgIAADwAAAAAAAAAAAAYwE4AAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T09:08:09.4Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 61,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Khoa\\ASP NET\\SOA_CUOIKI\\SOA_Danhmuc\\CategoryService.API\\appsettings.json",
+              "RelativeDocumentMoniker": "SOA_Danhmuc\\CategoryService.API\\appsettings.json",
+              "ToolTip": "C:\\Users\\Khoa\\ASP NET\\SOA_CUOIKI\\SOA_Danhmuc\\CategoryService.API\\appsettings.json",
+              "RelativeToolTip": "SOA_Danhmuc\\CategoryService.API\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-01-05T14:27:47.14Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 62,
+              "Title": "LocalhostHandler.cs",
+              "DocumentMoniker": "C:\\Users\\Khoa\\ASP NET\\SOA_CUOIKI\\ApiGateway\\Handlers\\LocalhostHandler.cs",
+              "RelativeDocumentMoniker": "ApiGateway\\Handlers\\LocalhostHandler.cs",
+              "ToolTip": "C:\\Users\\Khoa\\ASP NET\\SOA_CUOIKI\\ApiGateway\\Handlers\\LocalhostHandler.cs",
+              "RelativeToolTip": "ApiGateway\\Handlers\\LocalhostHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T08:53:42.163Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 63,
+              "Title": "SupplierService.cs",
+              "DocumentMoniker": "C:\\Users\\Khoa\\ASP NET\\SOA_CUOIKI\\SupplierService\\SupplierService\\SOA.SupplierService.Implementation\\SupplierService.cs",
+              "RelativeDocumentMoniker": "SupplierService\\SupplierService\\SOA.SupplierService.Implementation\\SupplierService.cs",
+              "ToolTip": "C:\\Users\\Khoa\\ASP NET\\SOA_CUOIKI\\SupplierService\\SupplierService\\SOA.SupplierService.Implementation\\SupplierService.cs",
+              "RelativeToolTip": "SupplierService\\SupplierService\\SOA.SupplierService.Implementation\\SupplierService.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAkwBkAAABLAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T08:53:12.982Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 64,
+              "Title": "WeatherForecast.cs",
+              "DocumentMoniker": "C:\\Users\\Khoa\\ASP NET\\SOA_CUOIKI\\SupplierService\\SupplierService\\SOA.SupplierService.API\\WeatherForecast.cs",
+              "RelativeDocumentMoniker": "SupplierService\\SupplierService\\SOA.SupplierService.API\\WeatherForecast.cs",
+              "ToolTip": "C:\\Users\\Khoa\\ASP NET\\SOA_CUOIKI\\SupplierService\\SupplierService\\SOA.SupplierService.API\\WeatherForecast.cs",
+              "RelativeToolTip": "SupplierService\\SupplierService\\SOA.SupplierService.API\\WeatherForecast.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T08:52:58.45Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 65,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\Khoa\\ASP NET\\SOA_CUOIKI\\UserManager\\UserManager.Contract\\Models\\User.cs",
+              "RelativeDocumentMoniker": "UserManager\\UserManager.Contract\\Models\\User.cs",
+              "ToolTip": "C:\\Users\\Khoa\\ASP NET\\SOA_CUOIKI\\UserManager\\UserManager.Contract\\Models\\User.cs",
+              "RelativeToolTip": "UserManager\\UserManager.Contract\\Models\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T08:52:14.757Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 66,
+              "Title": "RegisterRequest.cs",
+              "DocumentMoniker": "C:\\Users\\Khoa\\ASP NET\\SOA_CUOIKI\\UserManager\\UserManager.Contract\\Models\\RegisterRequest.cs",
+              "RelativeDocumentMoniker": "UserManager\\UserManager.Contract\\Models\\RegisterRequest.cs",
+              "ToolTip": "C:\\Users\\Khoa\\ASP NET\\SOA_CUOIKI\\UserManager\\UserManager.Contract\\Models\\RegisterRequest.cs",
+              "RelativeToolTip": "UserManager\\UserManager.Contract\\Models\\RegisterRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T08:52:13.249Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 67,
+              "Title": "LoginRequest.cs",
+              "DocumentMoniker": "C:\\Users\\Khoa\\ASP NET\\SOA_CUOIKI\\UserManager\\UserManager.Contract\\Models\\LoginRequest.cs",
+              "RelativeDocumentMoniker": "UserManager\\UserManager.Contract\\Models\\LoginRequest.cs",
+              "ToolTip": "C:\\Users\\Khoa\\ASP NET\\SOA_CUOIKI\\UserManager\\UserManager.Contract\\Models\\LoginRequest.cs",
+              "RelativeToolTip": "UserManager\\UserManager.Contract\\Models\\LoginRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T08:52:11.866Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 68,
+              "Title": "ProductDto.cs",
+              "DocumentMoniker": "C:\\Users\\Khoa\\ASP NET\\SOA_CUOIKI\\inventoryManager\\InventoryService.Contract\\Models\\ProductDto.cs",
+              "RelativeDocumentMoniker": "inventoryManager\\InventoryService.Contract\\Models\\ProductDto.cs",
+              "ToolTip": "C:\\Users\\Khoa\\ASP NET\\SOA_CUOIKI\\inventoryManager\\InventoryService.Contract\\Models\\ProductDto.cs",
+              "RelativeToolTip": "inventoryManager\\InventoryService.Contract\\Models\\ProductDto.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAuwBkAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-05T14:37:16.608Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 69,
+              "Title": "ProductService.cs",
+              "DocumentMoniker": "C:\\Users\\Khoa\\ASP NET\\SOA_CUOIKI\\inventoryManager\\InventoryService.Implement\\Services\\ProductService.cs",
+              "RelativeDocumentMoniker": "inventoryManager\\InventoryService.Implement\\Services\\ProductService.cs",
+              "ToolTip": "C:\\Users\\Khoa\\ASP NET\\SOA_CUOIKI\\inventoryManager\\InventoryService.Implement\\Services\\ProductService.cs",
+              "RelativeToolTip": "inventoryManager\\InventoryService.Implement\\Services\\ProductService.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAuwCoAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T07:34:29.455Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 70,
+              "Title": "Category.cs",
+              "DocumentMoniker": "C:\\Users\\Khoa\\ASP NET\\SOA_CUOIKI\\SOA_Danhmuc\\CategoryService.Contract\\Models\\Category.cs",
+              "RelativeDocumentMoniker": "SOA_Danhmuc\\CategoryService.Contract\\Models\\Category.cs",
+              "ToolTip": "C:\\Users\\Khoa\\ASP NET\\SOA_CUOIKI\\SOA_Danhmuc\\CategoryService.Contract\\Models\\Category.cs",
+              "RelativeToolTip": "SOA_Danhmuc\\CategoryService.Contract\\Models\\Category.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T07:41:15.473Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 71,
+              "Title": "CategoryServiceImpl.cs",
+              "DocumentMoniker": "C:\\Users\\Khoa\\ASP NET\\SOA_CUOIKI\\SOA_Danhmuc\\CategoryService.Implement\\Services\\CategoryServiceImpl.cs",
+              "RelativeDocumentMoniker": "SOA_Danhmuc\\CategoryService.Implement\\Services\\CategoryServiceImpl.cs",
+              "ToolTip": "C:\\Users\\Khoa\\ASP NET\\SOA_CUOIKI\\SOA_Danhmuc\\CategoryService.Implement\\Services\\CategoryServiceImpl.cs",
+              "RelativeToolTip": "SOA_Danhmuc\\CategoryService.Implement\\Services\\CategoryServiceImpl.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAA5wBUAAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T07:08:05.806Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 72,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\Khoa\\ASP NET\\SOA_CUOIKI\\SOA_Danhmuc\\CategoryService.API\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "SOA_Danhmuc\\CategoryService.API\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\Khoa\\ASP NET\\SOA_CUOIKI\\SOA_Danhmuc\\CategoryService.API\\Properties\\launchSettings.json",
+              "RelativeToolTip": "SOA_Danhmuc\\CategoryService.API\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAAB0AAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-07T07:33:08.498Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 74,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Khoa\\ASP NET\\SOA_CUOIKI\\inventoryManager\\InventoryService.Api\\appsettings.json",
+              "RelativeDocumentMoniker": "inventoryManager\\InventoryService.Api\\appsettings.json",
+              "ToolTip": "C:\\Users\\Khoa\\ASP NET\\SOA_CUOIKI\\inventoryManager\\InventoryService.Api\\appsettings.json",
+              "RelativeToolTip": "inventoryManager\\InventoryService.Api\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-01-08T06:23:29.997Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 73,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\Khoa\\ASP NET\\SOA_CUOIKI\\inventoryManager\\InventoryService.Api\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "inventoryManager\\InventoryService.Api\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\Khoa\\ASP NET\\SOA_CUOIKI\\inventoryManager\\InventoryService.Api\\Properties\\launchSettings.json",
+              "RelativeToolTip": "inventoryManager\\InventoryService.Api\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABgAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-07T07:35:19.023Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 75,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Khoa\\ASP NET\\SOA_CUOIKI\\SoaClient\\Views\\Product\\Index.cshtml",
+              "RelativeDocumentMoniker": "SoaClient\\Views\\Product\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Khoa\\ASP NET\\SOA_CUOIKI\\SoaClient\\Views\\Product\\Index.cshtml",
+              "RelativeToolTip": "SoaClient\\Views\\Product\\Index.cshtml",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-06T08:46:16.865Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 76,
+              "Title": "dbo.Products.sql",
+              "DocumentMoniker": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/ProductDb/True/SqlTable/dbo.Products.sql",
+              "ToolTip": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/ProductDb/True/SqlTable/dbo.Products.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2025-12-07T07:48:36.418Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 78,
+              "Title": "StockIn.cshtml",
+              "DocumentMoniker": "C:\\Users\\Khoa\\ASP NET\\SOA_CUOIKI\\SoaClient\\Views\\Inventory\\StockIn.cshtml",
+              "RelativeDocumentMoniker": "SoaClient\\Views\\Inventory\\StockIn.cshtml",
+              "ToolTip": "C:\\Users\\Khoa\\ASP NET\\SOA_CUOIKI\\SoaClient\\Views\\Inventory\\StockIn.cshtml",
+              "RelativeToolTip": "SoaClient\\Views\\Inventory\\StockIn.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-07T06:58:10.992Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 77,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\Khoa\\ASP NET\\SOA_CUOIKI\\SoaClient\\Views\\Product\\Edit.cshtml",
+              "RelativeDocumentMoniker": "SoaClient\\Views\\Product\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\Khoa\\ASP NET\\SOA_CUOIKI\\SoaClient\\Views\\Product\\Edit.cshtml",
+              "RelativeToolTip": "SoaClient\\Views\\Product\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-06T09:11:24.825Z"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

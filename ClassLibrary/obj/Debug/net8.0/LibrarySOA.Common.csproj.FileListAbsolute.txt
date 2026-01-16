@@ -1,0 +1,13 @@
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\ClassLibrary\bin\Debug\net8.0\LibrarySOA.Common.deps.json
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\ClassLibrary\bin\Debug\net8.0\LibrarySOA.Common.dll
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\ClassLibrary\bin\Debug\net8.0\LibrarySOA.Common.pdb
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\ClassLibrary\obj\Debug\net8.0\LibrarySOA.Common.csproj.AssemblyReference.cache
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\ClassLibrary\obj\Debug\net8.0\LibrarySOA.Common.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\ClassLibrary\obj\Debug\net8.0\LibrarySOA.Common.AssemblyInfoInputs.cache
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\ClassLibrary\obj\Debug\net8.0\LibrarySOA.Common.AssemblyInfo.cs
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\ClassLibrary\obj\Debug\net8.0\LibrarySOA.Common.csproj.CoreCompileInputs.cache
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\ClassLibrary\obj\Debug\net8.0\LibrarySOA.Common.sourcelink.json
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\ClassLibrary\obj\Debug\net8.0\LibrarySOA.Common.dll
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\ClassLibrary\obj\Debug\net8.0\refint\LibrarySOA.Common.dll
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\ClassLibrary\obj\Debug\net8.0\LibrarySOA.Common.pdb
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\ClassLibrary\obj\Debug\net8.0\ref\LibrarySOA.Common.dll

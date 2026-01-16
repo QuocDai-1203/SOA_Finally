@@ -1,0 +1,9 @@
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\SoaClientMVC\obj\Debug\net8.0\SoaClientMVC.csproj.AssemblyReference.cache
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\SoaClientMVC\obj\Debug\net8.0\SoaClientMVC.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\SoaClientMVC\obj\Debug\net8.0\SoaClientMVC.AssemblyInfoInputs.cache
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\SoaClientMVC\obj\Debug\net8.0\SoaClientMVC.AssemblyInfo.cs
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\SoaClientMVC\obj\Debug\net8.0\SoaClientMVC.csproj.CoreCompileInputs.cache
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\SoaClientMVC\obj\Debug\net8.0\SoaClientMVC.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\SoaClientMVC\obj\Debug\net8.0\SoaClientMVC.RazorAssemblyInfo.cache
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\SoaClientMVC\obj\Debug\net8.0\SoaClientMVC.RazorAssemblyInfo.cs
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\SoaClientMVC\obj\Debug\net8.0\SoaClientMVC.sourcelink.json

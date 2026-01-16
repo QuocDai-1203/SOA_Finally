@@ -1,0 +1,460 @@
+D:\MonHOC\soa\UserManager\userCK\bin\Debug\net8.0\appsettings.Development.json
+D:\MonHOC\soa\UserManager\userCK\bin\Debug\net8.0\appsettings.json
+D:\MonHOC\soa\UserManager\userCK\bin\Debug\net8.0\UserManager.Api.staticwebassets.endpoints.json
+D:\MonHOC\soa\UserManager\userCK\bin\Debug\net8.0\UserManager.Api.exe
+D:\MonHOC\soa\UserManager\userCK\bin\Debug\net8.0\UserManager.Api.deps.json
+D:\MonHOC\soa\UserManager\userCK\bin\Debug\net8.0\UserManager.Api.runtimeconfig.json
+D:\MonHOC\soa\UserManager\userCK\bin\Debug\net8.0\UserManager.Api.dll
+D:\MonHOC\soa\UserManager\userCK\bin\Debug\net8.0\UserManager.Api.pdb
+D:\MonHOC\soa\UserManager\userCK\bin\Debug\net8.0\Azure.Core.dll
+D:\MonHOC\soa\UserManager\userCK\bin\Debug\net8.0\Azure.Identity.dll
+D:\MonHOC\soa\UserManager\userCK\bin\Debug\net8.0\BCrypt.Net-Next.dll
+D:\MonHOC\soa\UserManager\userCK\bin\Debug\net8.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
+D:\MonHOC\soa\UserManager\userCK\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+D:\MonHOC\soa\UserManager\userCK\bin\Debug\net8.0\Microsoft.Data.SqlClient.dll
+D:\MonHOC\soa\UserManager\userCK\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+D:\MonHOC\soa\UserManager\userCK\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\MonHOC\soa\UserManager\userCK\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+D:\MonHOC\soa\UserManager\userCK\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+D:\MonHOC\soa\UserManager\userCK\bin\Debug\net8.0\Microsoft.Extensions.Caching.Memory.dll
+D:\MonHOC\soa\UserManager\userCK\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.dll
+D:\MonHOC\soa\UserManager\userCK\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\MonHOC\soa\UserManager\userCK\bin\Debug\net8.0\Microsoft.Extensions.Logging.dll
+D:\MonHOC\soa\UserManager\userCK\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+D:\MonHOC\soa\UserManager\userCK\bin\Debug\net8.0\Microsoft.Extensions.Options.dll
+D:\MonHOC\soa\UserManager\userCK\bin\Debug\net8.0\Microsoft.Identity.Client.dll
+D:\MonHOC\soa\UserManager\userCK\bin\Debug\net8.0\Microsoft.Identity.Client.Extensions.Msal.dll
+D:\MonHOC\soa\UserManager\userCK\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+D:\MonHOC\soa\UserManager\userCK\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\MonHOC\soa\UserManager\userCK\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+D:\MonHOC\soa\UserManager\userCK\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+D:\MonHOC\soa\UserManager\userCK\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\MonHOC\soa\UserManager\userCK\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+D:\MonHOC\soa\UserManager\userCK\bin\Debug\net8.0\Microsoft.OpenApi.dll
+D:\MonHOC\soa\UserManager\userCK\bin\Debug\net8.0\Microsoft.SqlServer.Server.dll
+D:\MonHOC\soa\UserManager\userCK\bin\Debug\net8.0\Microsoft.Win32.SystemEvents.dll
+D:\MonHOC\soa\UserManager\userCK\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+D:\MonHOC\soa\UserManager\userCK\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+D:\MonHOC\soa\UserManager\userCK\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+D:\MonHOC\soa\UserManager\userCK\bin\Debug\net8.0\System.ClientModel.dll
+D:\MonHOC\soa\UserManager\userCK\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+D:\MonHOC\soa\UserManager\userCK\bin\Debug\net8.0\System.Drawing.Common.dll
+D:\MonHOC\soa\UserManager\userCK\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+D:\MonHOC\soa\UserManager\userCK\bin\Debug\net8.0\System.Memory.Data.dll
+D:\MonHOC\soa\UserManager\userCK\bin\Debug\net8.0\System.Runtime.Caching.dll
+D:\MonHOC\soa\UserManager\userCK\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+D:\MonHOC\soa\UserManager\userCK\bin\Debug\net8.0\System.Security.Permissions.dll
+D:\MonHOC\soa\UserManager\userCK\bin\Debug\net8.0\System.Windows.Extensions.dll
+D:\MonHOC\soa\UserManager\userCK\bin\Debug\net8.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\MonHOC\soa\UserManager\userCK\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\MonHOC\soa\UserManager\userCK\bin\Debug\net8.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+D:\MonHOC\soa\UserManager\userCK\bin\Debug\net8.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\MonHOC\soa\UserManager\userCK\bin\Debug\net8.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\MonHOC\soa\UserManager\userCK\bin\Debug\net8.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+D:\MonHOC\soa\UserManager\userCK\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+D:\MonHOC\soa\UserManager\userCK\bin\Debug\net8.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+D:\MonHOC\soa\UserManager\userCK\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+D:\MonHOC\soa\UserManager\userCK\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+D:\MonHOC\soa\UserManager\userCK\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+D:\MonHOC\soa\UserManager\userCK\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+D:\MonHOC\soa\UserManager\userCK\bin\Debug\net8.0\UserManager.Contract.dll
+D:\MonHOC\soa\UserManager\userCK\bin\Debug\net8.0\UserManager.Implement.dll
+D:\MonHOC\soa\UserManager\userCK\bin\Debug\net8.0\UserManager.Contract.pdb
+D:\MonHOC\soa\UserManager\userCK\bin\Debug\net8.0\UserManager.Implement.pdb
+D:\MonHOC\soa\UserManager\userCK\obj\Debug\net8.0\UserManager.Api.csproj.AssemblyReference.cache
+D:\MonHOC\soa\UserManager\userCK\obj\Debug\net8.0\rpswa.dswa.cache.json
+D:\MonHOC\soa\UserManager\userCK\obj\Debug\net8.0\UserManager.Api.GeneratedMSBuildEditorConfig.editorconfig
+D:\MonHOC\soa\UserManager\userCK\obj\Debug\net8.0\UserManager.Api.AssemblyInfoInputs.cache
+D:\MonHOC\soa\UserManager\userCK\obj\Debug\net8.0\UserManager.Api.AssemblyInfo.cs
+D:\MonHOC\soa\UserManager\userCK\obj\Debug\net8.0\UserManager.Api.csproj.CoreCompileInputs.cache
+D:\MonHOC\soa\UserManager\userCK\obj\Debug\net8.0\UserManager.Api.MvcApplicationPartsAssemblyInfo.cs
+D:\MonHOC\soa\UserManager\userCK\obj\Debug\net8.0\UserManager.Api.MvcApplicationPartsAssemblyInfo.cache
+D:\MonHOC\soa\UserManager\userCK\obj\Debug\net8.0\rjimswa.dswa.cache.json
+D:\MonHOC\soa\UserManager\userCK\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+D:\MonHOC\soa\UserManager\userCK\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+D:\MonHOC\soa\UserManager\userCK\obj\Debug\net8.0\scopedcss\bundle\UserManager.Api.styles.css
+D:\MonHOC\soa\UserManager\userCK\obj\Debug\net8.0\staticwebassets.build.json
+D:\MonHOC\soa\UserManager\userCK\obj\Debug\net8.0\staticwebassets.build.json.cache
+D:\MonHOC\soa\UserManager\userCK\obj\Debug\net8.0\staticwebassets.development.json
+D:\MonHOC\soa\UserManager\userCK\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+D:\MonHOC\soa\UserManager\userCK\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+D:\MonHOC\soa\UserManager\userCK\obj\Debug\net8.0\UserMana.541C21D6.Up2Date
+D:\MonHOC\soa\UserManager\userCK\obj\Debug\net8.0\UserManager.Api.dll
+D:\MonHOC\soa\UserManager\userCK\obj\Debug\net8.0\refint\UserManager.Api.dll
+D:\MonHOC\soa\UserManager\userCK\obj\Debug\net8.0\UserManager.Api.pdb
+D:\MonHOC\soa\UserManager\userCK\obj\Debug\net8.0\UserManager.Api.genruntimeconfig.cache
+D:\MonHOC\soa\UserManager\userCK\obj\Debug\net8.0\ref\UserManager.Api.dll
+D:\MonHOC\soa\UserManager\userCK\bin\Debug\net8.0\Humanizer.dll
+D:\MonHOC\soa\UserManager\userCK\bin\Debug\net8.0\Microsoft.CodeAnalysis.dll
+D:\MonHOC\soa\UserManager\userCK\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.dll
+D:\MonHOC\soa\UserManager\userCK\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+D:\MonHOC\soa\UserManager\userCK\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.dll
+D:\MonHOC\soa\UserManager\userCK\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Design.dll
+D:\MonHOC\soa\UserManager\userCK\bin\Debug\net8.0\Microsoft.Extensions.DependencyModel.dll
+D:\MonHOC\soa\UserManager\userCK\bin\Debug\net8.0\Mono.TextTemplating.dll
+D:\MonHOC\soa\UserManager\userCK\bin\Debug\net8.0\System.CodeDom.dll
+D:\MonHOC\soa\UserManager\userCK\bin\Debug\net8.0\System.Composition.AttributedModel.dll
+D:\MonHOC\soa\UserManager\userCK\bin\Debug\net8.0\System.Composition.Convention.dll
+D:\MonHOC\soa\UserManager\userCK\bin\Debug\net8.0\System.Composition.Hosting.dll
+D:\MonHOC\soa\UserManager\userCK\bin\Debug\net8.0\System.Composition.Runtime.dll
+D:\MonHOC\soa\UserManager\userCK\bin\Debug\net8.0\System.Composition.TypedParts.dll
+D:\MonHOC\soa\UserManager\userCK\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.resources.dll
+D:\MonHOC\soa\UserManager\userCK\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.resources.dll
+D:\MonHOC\soa\UserManager\userCK\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.resources.dll
+D:\MonHOC\soa\UserManager\userCK\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.resources.dll
+D:\MonHOC\soa\UserManager\userCK\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.resources.dll
+D:\MonHOC\soa\UserManager\userCK\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.resources.dll
+D:\MonHOC\soa\UserManager\userCK\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.resources.dll
+D:\MonHOC\soa\UserManager\userCK\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.resources.dll
+D:\MonHOC\soa\UserManager\userCK\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+D:\MonHOC\soa\UserManager\userCK\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.resources.dll
+D:\MonHOC\soa\UserManager\userCK\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.resources.dll
+D:\MonHOC\soa\UserManager\userCK\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+D:\MonHOC\soa\UserManager\userCK\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+D:\MonHOC\soa\UserManager\userCK\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\MonHOC\soa\UserManager\userCK\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\MonHOC\soa\UserManager\userCK\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\MonHOC\soa\UserManager\userCK\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\MonHOC\soa\UserManager\userCK\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\MonHOC\soa\UserManager\userCK\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\MonHOC\soa\UserManager\userCK\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\MonHOC\soa\UserManager\userCK\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\MonHOC\soa\UserManager\userCK\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\MonHOC\soa\UserManager\userCK\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\MonHOC\soa\UserManager\userCK\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\MonHOC\soa\UserManager\userCK\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\MonHOC\soa\UserManager\userCK\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\MonHOC\soa\UserManager\userCK\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\MonHOC\soa\UserManager\userCK\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\MonHOC\soa\UserManager\userCK\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\MonHOC\soa\UserManager\userCK\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\MonHOC\soa\UserManager\userCK\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\MonHOC\soa\UserManager\userCK\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\MonHOC\soa\UserManager\userCK\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\MonHOC\soa\UserManager\userCK\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\MonHOC\soa\UserManager\userCK\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\MonHOC\soa\UserManager\userCK\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\MonHOC\soa\UserManager\userCK\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\MonHOC\soa\UserManager\userCK\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\MonHOC\soa\UserManager\userCK\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\MonHOC\soa\UserManager\userCK\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\MonHOC\soa\UserManager\userCK\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\MonHOC\soa\UserManager\userCK\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\MonHOC\soa\UserManager\userCK\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\MonHOC\soa\UserManager\userCK\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\MonHOC\soa\UserManager\userCK\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\MonHOC\soa\UserManager\userCK\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\MonHOC\soa\UserManager\userCK\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\MonHOC\soa\UserManager\userCK\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\MonHOC\soa\UserManager\userCK\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\MonHOC\soa\UserManager\userCK\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\MonHOC\soa\UserManager\userCK\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\MonHOC\soa\UserManager\userCK\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\MonHOC\soa\UserManager\UserManager.Api\bin\Debug\net8.0\appsettings.Development.json
+D:\MonHOC\soa\UserManager\UserManager.Api\bin\Debug\net8.0\appsettings.json
+D:\MonHOC\soa\UserManager\UserManager.Api\bin\Debug\net8.0\UserManager.Api.staticwebassets.endpoints.json
+D:\MonHOC\soa\UserManager\UserManager.Api\bin\Debug\net8.0\UserManager.Api.exe
+D:\MonHOC\soa\UserManager\UserManager.Api\bin\Debug\net8.0\UserManager.Api.deps.json
+D:\MonHOC\soa\UserManager\UserManager.Api\bin\Debug\net8.0\UserManager.Api.runtimeconfig.json
+D:\MonHOC\soa\UserManager\UserManager.Api\bin\Debug\net8.0\UserManager.Api.dll
+D:\MonHOC\soa\UserManager\UserManager.Api\bin\Debug\net8.0\UserManager.Api.pdb
+D:\MonHOC\soa\UserManager\UserManager.Api\bin\Debug\net8.0\Azure.Core.dll
+D:\MonHOC\soa\UserManager\UserManager.Api\bin\Debug\net8.0\Azure.Identity.dll
+D:\MonHOC\soa\UserManager\UserManager.Api\bin\Debug\net8.0\BCrypt.Net-Next.dll
+D:\MonHOC\soa\UserManager\UserManager.Api\bin\Debug\net8.0\Humanizer.dll
+D:\MonHOC\soa\UserManager\UserManager.Api\bin\Debug\net8.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
+D:\MonHOC\soa\UserManager\UserManager.Api\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+D:\MonHOC\soa\UserManager\UserManager.Api\bin\Debug\net8.0\Microsoft.CodeAnalysis.dll
+D:\MonHOC\soa\UserManager\UserManager.Api\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.dll
+D:\MonHOC\soa\UserManager\UserManager.Api\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+D:\MonHOC\soa\UserManager\UserManager.Api\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.dll
+D:\MonHOC\soa\UserManager\UserManager.Api\bin\Debug\net8.0\Microsoft.Data.SqlClient.dll
+D:\MonHOC\soa\UserManager\UserManager.Api\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+D:\MonHOC\soa\UserManager\UserManager.Api\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\MonHOC\soa\UserManager\UserManager.Api\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Design.dll
+D:\MonHOC\soa\UserManager\UserManager.Api\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+D:\MonHOC\soa\UserManager\UserManager.Api\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+D:\MonHOC\soa\UserManager\UserManager.Api\bin\Debug\net8.0\Microsoft.Extensions.Caching.Memory.dll
+D:\MonHOC\soa\UserManager\UserManager.Api\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.dll
+D:\MonHOC\soa\UserManager\UserManager.Api\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\MonHOC\soa\UserManager\UserManager.Api\bin\Debug\net8.0\Microsoft.Extensions.DependencyModel.dll
+D:\MonHOC\soa\UserManager\UserManager.Api\bin\Debug\net8.0\Microsoft.Extensions.Logging.dll
+D:\MonHOC\soa\UserManager\UserManager.Api\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+D:\MonHOC\soa\UserManager\UserManager.Api\bin\Debug\net8.0\Microsoft.Extensions.Options.dll
+D:\MonHOC\soa\UserManager\UserManager.Api\bin\Debug\net8.0\Microsoft.Identity.Client.dll
+D:\MonHOC\soa\UserManager\UserManager.Api\bin\Debug\net8.0\Microsoft.Identity.Client.Extensions.Msal.dll
+D:\MonHOC\soa\UserManager\UserManager.Api\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+D:\MonHOC\soa\UserManager\UserManager.Api\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\MonHOC\soa\UserManager\UserManager.Api\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+D:\MonHOC\soa\UserManager\UserManager.Api\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+D:\MonHOC\soa\UserManager\UserManager.Api\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\MonHOC\soa\UserManager\UserManager.Api\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+D:\MonHOC\soa\UserManager\UserManager.Api\bin\Debug\net8.0\Microsoft.OpenApi.dll
+D:\MonHOC\soa\UserManager\UserManager.Api\bin\Debug\net8.0\Microsoft.SqlServer.Server.dll
+D:\MonHOC\soa\UserManager\UserManager.Api\bin\Debug\net8.0\Microsoft.Win32.SystemEvents.dll
+D:\MonHOC\soa\UserManager\UserManager.Api\bin\Debug\net8.0\Mono.TextTemplating.dll
+D:\MonHOC\soa\UserManager\UserManager.Api\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+D:\MonHOC\soa\UserManager\UserManager.Api\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+D:\MonHOC\soa\UserManager\UserManager.Api\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+D:\MonHOC\soa\UserManager\UserManager.Api\bin\Debug\net8.0\System.ClientModel.dll
+D:\MonHOC\soa\UserManager\UserManager.Api\bin\Debug\net8.0\System.CodeDom.dll
+D:\MonHOC\soa\UserManager\UserManager.Api\bin\Debug\net8.0\System.Composition.AttributedModel.dll
+D:\MonHOC\soa\UserManager\UserManager.Api\bin\Debug\net8.0\System.Composition.Convention.dll
+D:\MonHOC\soa\UserManager\UserManager.Api\bin\Debug\net8.0\System.Composition.Hosting.dll
+D:\MonHOC\soa\UserManager\UserManager.Api\bin\Debug\net8.0\System.Composition.Runtime.dll
+D:\MonHOC\soa\UserManager\UserManager.Api\bin\Debug\net8.0\System.Composition.TypedParts.dll
+D:\MonHOC\soa\UserManager\UserManager.Api\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+D:\MonHOC\soa\UserManager\UserManager.Api\bin\Debug\net8.0\System.Drawing.Common.dll
+D:\MonHOC\soa\UserManager\UserManager.Api\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+D:\MonHOC\soa\UserManager\UserManager.Api\bin\Debug\net8.0\System.Memory.Data.dll
+D:\MonHOC\soa\UserManager\UserManager.Api\bin\Debug\net8.0\System.Runtime.Caching.dll
+D:\MonHOC\soa\UserManager\UserManager.Api\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+D:\MonHOC\soa\UserManager\UserManager.Api\bin\Debug\net8.0\System.Security.Permissions.dll
+D:\MonHOC\soa\UserManager\UserManager.Api\bin\Debug\net8.0\System.Windows.Extensions.dll
+D:\MonHOC\soa\UserManager\UserManager.Api\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.resources.dll
+D:\MonHOC\soa\UserManager\UserManager.Api\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.resources.dll
+D:\MonHOC\soa\UserManager\UserManager.Api\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.resources.dll
+D:\MonHOC\soa\UserManager\UserManager.Api\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.resources.dll
+D:\MonHOC\soa\UserManager\UserManager.Api\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.resources.dll
+D:\MonHOC\soa\UserManager\UserManager.Api\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.resources.dll
+D:\MonHOC\soa\UserManager\UserManager.Api\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.resources.dll
+D:\MonHOC\soa\UserManager\UserManager.Api\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.resources.dll
+D:\MonHOC\soa\UserManager\UserManager.Api\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+D:\MonHOC\soa\UserManager\UserManager.Api\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.resources.dll
+D:\MonHOC\soa\UserManager\UserManager.Api\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.resources.dll
+D:\MonHOC\soa\UserManager\UserManager.Api\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+D:\MonHOC\soa\UserManager\UserManager.Api\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+D:\MonHOC\soa\UserManager\UserManager.Api\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\MonHOC\soa\UserManager\UserManager.Api\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\MonHOC\soa\UserManager\UserManager.Api\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\MonHOC\soa\UserManager\UserManager.Api\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\MonHOC\soa\UserManager\UserManager.Api\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\MonHOC\soa\UserManager\UserManager.Api\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\MonHOC\soa\UserManager\UserManager.Api\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\MonHOC\soa\UserManager\UserManager.Api\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\MonHOC\soa\UserManager\UserManager.Api\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\MonHOC\soa\UserManager\UserManager.Api\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\MonHOC\soa\UserManager\UserManager.Api\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\MonHOC\soa\UserManager\UserManager.Api\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\MonHOC\soa\UserManager\UserManager.Api\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\MonHOC\soa\UserManager\UserManager.Api\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\MonHOC\soa\UserManager\UserManager.Api\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\MonHOC\soa\UserManager\UserManager.Api\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\MonHOC\soa\UserManager\UserManager.Api\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\MonHOC\soa\UserManager\UserManager.Api\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\MonHOC\soa\UserManager\UserManager.Api\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\MonHOC\soa\UserManager\UserManager.Api\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\MonHOC\soa\UserManager\UserManager.Api\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\MonHOC\soa\UserManager\UserManager.Api\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\MonHOC\soa\UserManager\UserManager.Api\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\MonHOC\soa\UserManager\UserManager.Api\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\MonHOC\soa\UserManager\UserManager.Api\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\MonHOC\soa\UserManager\UserManager.Api\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\MonHOC\soa\UserManager\UserManager.Api\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\MonHOC\soa\UserManager\UserManager.Api\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\MonHOC\soa\UserManager\UserManager.Api\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\MonHOC\soa\UserManager\UserManager.Api\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\MonHOC\soa\UserManager\UserManager.Api\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\MonHOC\soa\UserManager\UserManager.Api\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\MonHOC\soa\UserManager\UserManager.Api\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\MonHOC\soa\UserManager\UserManager.Api\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\MonHOC\soa\UserManager\UserManager.Api\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\MonHOC\soa\UserManager\UserManager.Api\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\MonHOC\soa\UserManager\UserManager.Api\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\MonHOC\soa\UserManager\UserManager.Api\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\MonHOC\soa\UserManager\UserManager.Api\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\MonHOC\soa\UserManager\UserManager.Api\bin\Debug\net8.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\MonHOC\soa\UserManager\UserManager.Api\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\MonHOC\soa\UserManager\UserManager.Api\bin\Debug\net8.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+D:\MonHOC\soa\UserManager\UserManager.Api\bin\Debug\net8.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\MonHOC\soa\UserManager\UserManager.Api\bin\Debug\net8.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\MonHOC\soa\UserManager\UserManager.Api\bin\Debug\net8.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+D:\MonHOC\soa\UserManager\UserManager.Api\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+D:\MonHOC\soa\UserManager\UserManager.Api\bin\Debug\net8.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+D:\MonHOC\soa\UserManager\UserManager.Api\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+D:\MonHOC\soa\UserManager\UserManager.Api\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+D:\MonHOC\soa\UserManager\UserManager.Api\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+D:\MonHOC\soa\UserManager\UserManager.Api\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+D:\MonHOC\soa\UserManager\UserManager.Api\bin\Debug\net8.0\UserManager.Contract.dll
+D:\MonHOC\soa\UserManager\UserManager.Api\bin\Debug\net8.0\UserManager.Implement.dll
+D:\MonHOC\soa\UserManager\UserManager.Api\bin\Debug\net8.0\UserManager.Contract.pdb
+D:\MonHOC\soa\UserManager\UserManager.Api\bin\Debug\net8.0\UserManager.Implement.pdb
+D:\MonHOC\soa\UserManager\UserManager.Api\obj\Debug\net8.0\UserManager.Api.csproj.AssemblyReference.cache
+D:\MonHOC\soa\UserManager\UserManager.Api\obj\Debug\net8.0\rpswa.dswa.cache.json
+D:\MonHOC\soa\UserManager\UserManager.Api\obj\Debug\net8.0\UserManager.Api.GeneratedMSBuildEditorConfig.editorconfig
+D:\MonHOC\soa\UserManager\UserManager.Api\obj\Debug\net8.0\UserManager.Api.AssemblyInfoInputs.cache
+D:\MonHOC\soa\UserManager\UserManager.Api\obj\Debug\net8.0\UserManager.Api.AssemblyInfo.cs
+D:\MonHOC\soa\UserManager\UserManager.Api\obj\Debug\net8.0\UserManager.Api.csproj.CoreCompileInputs.cache
+D:\MonHOC\soa\UserManager\UserManager.Api\obj\Debug\net8.0\UserManager.Api.MvcApplicationPartsAssemblyInfo.cs
+D:\MonHOC\soa\UserManager\UserManager.Api\obj\Debug\net8.0\UserManager.Api.MvcApplicationPartsAssemblyInfo.cache
+D:\MonHOC\soa\UserManager\UserManager.Api\obj\Debug\net8.0\rjimswa.dswa.cache.json
+D:\MonHOC\soa\UserManager\UserManager.Api\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+D:\MonHOC\soa\UserManager\UserManager.Api\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+D:\MonHOC\soa\UserManager\UserManager.Api\obj\Debug\net8.0\scopedcss\bundle\UserManager.Api.styles.css
+D:\MonHOC\soa\UserManager\UserManager.Api\obj\Debug\net8.0\staticwebassets.build.json
+D:\MonHOC\soa\UserManager\UserManager.Api\obj\Debug\net8.0\staticwebassets.build.json.cache
+D:\MonHOC\soa\UserManager\UserManager.Api\obj\Debug\net8.0\staticwebassets.development.json
+D:\MonHOC\soa\UserManager\UserManager.Api\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+D:\MonHOC\soa\UserManager\UserManager.Api\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+D:\MonHOC\soa\UserManager\UserManager.Api\obj\Debug\net8.0\UserMana.541C21D6.Up2Date
+D:\MonHOC\soa\UserManager\UserManager.Api\obj\Debug\net8.0\UserManager.Api.dll
+D:\MonHOC\soa\UserManager\UserManager.Api\obj\Debug\net8.0\refint\UserManager.Api.dll
+D:\MonHOC\soa\UserManager\UserManager.Api\obj\Debug\net8.0\UserManager.Api.pdb
+D:\MonHOC\soa\UserManager\UserManager.Api\obj\Debug\net8.0\UserManager.Api.genruntimeconfig.cache
+D:\MonHOC\soa\UserManager\UserManager.Api\obj\Debug\net8.0\ref\UserManager.Api.dll
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\UserManager\UserManager.Api\bin\Debug\net8.0\appsettings.Development.json
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\UserManager\UserManager.Api\bin\Debug\net8.0\appsettings.json
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\UserManager\UserManager.Api\bin\Debug\net8.0\UserManager.Api.exe
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\UserManager\UserManager.Api\bin\Debug\net8.0\UserManager.Api.deps.json
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\UserManager\UserManager.Api\bin\Debug\net8.0\UserManager.Api.runtimeconfig.json
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\UserManager\UserManager.Api\bin\Debug\net8.0\UserManager.Api.dll
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\UserManager\UserManager.Api\bin\Debug\net8.0\UserManager.Api.pdb
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\UserManager\UserManager.Api\bin\Debug\net8.0\Azure.Core.dll
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\UserManager\UserManager.Api\bin\Debug\net8.0\Azure.Identity.dll
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\UserManager\UserManager.Api\bin\Debug\net8.0\BCrypt.Net-Next.dll
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\UserManager\UserManager.Api\bin\Debug\net8.0\Humanizer.dll
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\UserManager\UserManager.Api\bin\Debug\net8.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\UserManager\UserManager.Api\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\UserManager\UserManager.Api\bin\Debug\net8.0\Microsoft.CodeAnalysis.dll
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\UserManager\UserManager.Api\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\UserManager\UserManager.Api\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\UserManager\UserManager.Api\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.dll
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\UserManager\UserManager.Api\bin\Debug\net8.0\Microsoft.Data.SqlClient.dll
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\UserManager\UserManager.Api\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\UserManager\UserManager.Api\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\UserManager\UserManager.Api\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Design.dll
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\UserManager\UserManager.Api\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\UserManager\UserManager.Api\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\UserManager\UserManager.Api\bin\Debug\net8.0\Microsoft.Extensions.Caching.Memory.dll
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\UserManager\UserManager.Api\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\UserManager\UserManager.Api\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\UserManager\UserManager.Api\bin\Debug\net8.0\Microsoft.Extensions.DependencyModel.dll
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\UserManager\UserManager.Api\bin\Debug\net8.0\Microsoft.Extensions.Logging.dll
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\UserManager\UserManager.Api\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\UserManager\UserManager.Api\bin\Debug\net8.0\Microsoft.Extensions.Options.dll
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\UserManager\UserManager.Api\bin\Debug\net8.0\Microsoft.Identity.Client.dll
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\UserManager\UserManager.Api\bin\Debug\net8.0\Microsoft.Identity.Client.Extensions.Msal.dll
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\UserManager\UserManager.Api\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\UserManager\UserManager.Api\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\UserManager\UserManager.Api\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\UserManager\UserManager.Api\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\UserManager\UserManager.Api\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\UserManager\UserManager.Api\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\UserManager\UserManager.Api\bin\Debug\net8.0\Microsoft.OpenApi.dll
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\UserManager\UserManager.Api\bin\Debug\net8.0\Microsoft.SqlServer.Server.dll
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\UserManager\UserManager.Api\bin\Debug\net8.0\Microsoft.Win32.SystemEvents.dll
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\UserManager\UserManager.Api\bin\Debug\net8.0\Mono.TextTemplating.dll
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\UserManager\UserManager.Api\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\UserManager\UserManager.Api\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\UserManager\UserManager.Api\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\UserManager\UserManager.Api\bin\Debug\net8.0\System.ClientModel.dll
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\UserManager\UserManager.Api\bin\Debug\net8.0\System.CodeDom.dll
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\UserManager\UserManager.Api\bin\Debug\net8.0\System.Composition.AttributedModel.dll
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\UserManager\UserManager.Api\bin\Debug\net8.0\System.Composition.Convention.dll
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\UserManager\UserManager.Api\bin\Debug\net8.0\System.Composition.Hosting.dll
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\UserManager\UserManager.Api\bin\Debug\net8.0\System.Composition.Runtime.dll
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\UserManager\UserManager.Api\bin\Debug\net8.0\System.Composition.TypedParts.dll
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\UserManager\UserManager.Api\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\UserManager\UserManager.Api\bin\Debug\net8.0\System.Drawing.Common.dll
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\UserManager\UserManager.Api\bin\Debug\net8.0\System.Formats.Asn1.dll
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\UserManager\UserManager.Api\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\UserManager\UserManager.Api\bin\Debug\net8.0\System.Memory.Data.dll
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\UserManager\UserManager.Api\bin\Debug\net8.0\System.Runtime.Caching.dll
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\UserManager\UserManager.Api\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\UserManager\UserManager.Api\bin\Debug\net8.0\System.Security.Permissions.dll
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\UserManager\UserManager.Api\bin\Debug\net8.0\System.Windows.Extensions.dll
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\UserManager\UserManager.Api\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\UserManager\UserManager.Api\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\UserManager\UserManager.Api\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\UserManager\UserManager.Api\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\UserManager\UserManager.Api\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\UserManager\UserManager.Api\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\UserManager\UserManager.Api\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\UserManager\UserManager.Api\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\UserManager\UserManager.Api\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\UserManager\UserManager.Api\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\UserManager\UserManager.Api\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\UserManager\UserManager.Api\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\UserManager\UserManager.Api\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\UserManager\UserManager.Api\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\UserManager\UserManager.Api\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\UserManager\UserManager.Api\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\UserManager\UserManager.Api\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\UserManager\UserManager.Api\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\UserManager\UserManager.Api\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\UserManager\UserManager.Api\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\UserManager\UserManager.Api\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\UserManager\UserManager.Api\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\UserManager\UserManager.Api\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\UserManager\UserManager.Api\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\UserManager\UserManager.Api\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\UserManager\UserManager.Api\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\UserManager\UserManager.Api\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\UserManager\UserManager.Api\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\UserManager\UserManager.Api\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\UserManager\UserManager.Api\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\UserManager\UserManager.Api\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\UserManager\UserManager.Api\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\UserManager\UserManager.Api\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\UserManager\UserManager.Api\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\UserManager\UserManager.Api\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\UserManager\UserManager.Api\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\UserManager\UserManager.Api\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\UserManager\UserManager.Api\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\UserManager\UserManager.Api\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\UserManager\UserManager.Api\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\UserManager\UserManager.Api\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\UserManager\UserManager.Api\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\UserManager\UserManager.Api\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\UserManager\UserManager.Api\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\UserManager\UserManager.Api\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\UserManager\UserManager.Api\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\UserManager\UserManager.Api\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\UserManager\UserManager.Api\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\UserManager\UserManager.Api\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\UserManager\UserManager.Api\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\UserManager\UserManager.Api\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\UserManager\UserManager.Api\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\UserManager\UserManager.Api\bin\Debug\net8.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\UserManager\UserManager.Api\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\UserManager\UserManager.Api\bin\Debug\net8.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\UserManager\UserManager.Api\bin\Debug\net8.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\UserManager\UserManager.Api\bin\Debug\net8.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\UserManager\UserManager.Api\bin\Debug\net8.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\UserManager\UserManager.Api\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\UserManager\UserManager.Api\bin\Debug\net8.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\UserManager\UserManager.Api\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\UserManager\UserManager.Api\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\UserManager\UserManager.Api\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\UserManager\UserManager.Api\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\UserManager\UserManager.Api\bin\Debug\net8.0\UserManager.Contract.dll
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\UserManager\UserManager.Api\bin\Debug\net8.0\UserManager.Implement.dll
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\UserManager\UserManager.Api\bin\Debug\net8.0\UserManager.Contract.pdb
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\UserManager\UserManager.Api\bin\Debug\net8.0\UserManager.Implement.pdb
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\UserManager\UserManager.Api\obj\Debug\net8.0\UserManager.Api.csproj.AssemblyReference.cache
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\UserManager\UserManager.Api\obj\Debug\net8.0\UserManager.Api.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\UserManager\UserManager.Api\obj\Debug\net8.0\UserManager.Api.AssemblyInfoInputs.cache
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\UserManager\UserManager.Api\obj\Debug\net8.0\UserManager.Api.AssemblyInfo.cs
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\UserManager\UserManager.Api\obj\Debug\net8.0\UserManager.Api.csproj.CoreCompileInputs.cache
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\UserManager\UserManager.Api\obj\Debug\net8.0\UserManager.Api.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\UserManager\UserManager.Api\obj\Debug\net8.0\UserManager.Api.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\UserManager\UserManager.Api\obj\Debug\net8.0\UserManager.Api.sourcelink.json
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\UserManager\UserManager.Api\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\UserManager\UserManager.Api\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\UserManager\UserManager.Api\obj\Debug\net8.0\staticwebassets\msbuild.UserManager.Api.Microsoft.AspNetCore.StaticWebAssets.props
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\UserManager\UserManager.Api\obj\Debug\net8.0\staticwebassets\msbuild.build.UserManager.Api.props
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\UserManager\UserManager.Api\obj\Debug\net8.0\staticwebassets\msbuild.buildMultiTargeting.UserManager.Api.props
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\UserManager\UserManager.Api\obj\Debug\net8.0\staticwebassets\msbuild.buildTransitive.UserManager.Api.props
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\UserManager\UserManager.Api\obj\Debug\net8.0\staticwebassets.pack.json
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\UserManager\UserManager.Api\obj\Debug\net8.0\scopedcss\bundle\UserManager.Api.styles.css
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\UserManager\UserManager.Api\obj\Debug\net8.0\UserMana.541C21D6.Up2Date
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\UserManager\UserManager.Api\obj\Debug\net8.0\UserManager.Api.dll
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\UserManager\UserManager.Api\obj\Debug\net8.0\refint\UserManager.Api.dll
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\UserManager\UserManager.Api\obj\Debug\net8.0\UserManager.Api.pdb
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\UserManager\UserManager.Api\obj\Debug\net8.0\UserManager.Api.genruntimeconfig.cache
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\UserManager\UserManager.Api\obj\Debug\net8.0\ref\UserManager.Api.dll
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\UserManager\UserManager.Api\bin\Debug\net8.0\Consul.dll
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\UserManager\UserManager.Api\bin\Debug\net8.0\Newtonsoft.Json.dll
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\UserManager\UserManager.Api\bin\Debug\net8.0\Winton.Extensions.Configuration.Consul.dll
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\UserManager\UserManager.Api\bin\Debug\net8.0\LibrarySOA.Common.dll
+C:\Users\Khoa\ASP NET\SOA_CUOIKI\UserManager\UserManager.Api\bin\Debug\net8.0\LibrarySOA.Common.pdb

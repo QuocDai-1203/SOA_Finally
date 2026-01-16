@@ -1,0 +1,6 @@
+@userCK_HostAddress = http://localhost:5038
+
+GET {{userCK_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

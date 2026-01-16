@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="..\build\SOA.SupplierService.API.props" />
+</Project>

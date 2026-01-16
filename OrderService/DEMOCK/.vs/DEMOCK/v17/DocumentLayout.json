@@ -1,0 +1,232 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Desktop\\demosql2\\SOA.NET\\DEMOCK\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A50CE324-22B1-4CD8-BFCE-378AD0DC64B9}|SOA.OrderService.API\\SOA.OrderService.API.csproj|d:\\desktop\\demosql2\\soa.net\\demock\\soa.orderservice.api\\soa.orderservice.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{A50CE324-22B1-4CD8-BFCE-378AD0DC64B9}|SOA.OrderService.API\\SOA.OrderService.API.csproj|solutionrelative:soa.orderservice.api\\soa.orderservice.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4F164F6-3433-459A-A502-9AC78C97C85C}|SOA.OrderService.Implementation\\SOA.OrderService.Implementation.csproj|d:\\desktop\\demosql2\\soa.net\\demock\\soa.orderservice.implementation\\soa.orderservice.implementation.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{B4F164F6-3433-459A-A502-9AC78C97C85C}|SOA.OrderService.Implementation\\SOA.OrderService.Implementation.csproj|solutionrelative:soa.orderservice.implementation\\soa.orderservice.implementation.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B44FAF5E-0308-4D8F-BBFF-6F0B3F9ECBD5}|SOA.OrderService.Contracts\\SOA.OrderService.Contracts.csproj|d:\\desktop\\demosql2\\soa.net\\demock\\soa.orderservice.contracts\\soa.orderservice.contracts.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{B44FAF5E-0308-4D8F-BBFF-6F0B3F9ECBD5}|SOA.OrderService.Contracts\\SOA.OrderService.Contracts.csproj|solutionrelative:soa.orderservice.contracts\\soa.orderservice.contracts.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A50CE324-22B1-4CD8-BFCE-378AD0DC64B9}|SOA.OrderService.API\\SOA.OrderService.API.csproj|d:\\desktop\\demosql2\\soa.net\\demock\\soa.orderservice.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A50CE324-22B1-4CD8-BFCE-378AD0DC64B9}|SOA.OrderService.API\\SOA.OrderService.API.csproj|solutionrelative:soa.orderservice.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A50CE324-22B1-4CD8-BFCE-378AD0DC64B9}|SOA.OrderService.API\\SOA.OrderService.API.csproj|d:\\desktop\\demosql2\\soa.net\\demock\\soa.orderservice.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A50CE324-22B1-4CD8-BFCE-378AD0DC64B9}|SOA.OrderService.API\\SOA.OrderService.API.csproj|solutionrelative:soa.orderservice.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4F164F6-3433-459A-A502-9AC78C97C85C}|SOA.OrderService.Implementation\\SOA.OrderService.Implementation.csproj|d:\\desktop\\demosql2\\soa.net\\demock\\soa.orderservice.implementation\\orderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4F164F6-3433-459A-A502-9AC78C97C85C}|SOA.OrderService.Implementation\\SOA.OrderService.Implementation.csproj|solutionrelative:soa.orderservice.implementation\\orderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4F164F6-3433-459A-A502-9AC78C97C85C}|SOA.OrderService.Implementation\\SOA.OrderService.Implementation.csproj|d:\\desktop\\demosql2\\soa.net\\demock\\soa.orderservice.implementation\\data\\orderdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4F164F6-3433-459A-A502-9AC78C97C85C}|SOA.OrderService.Implementation\\SOA.OrderService.Implementation.csproj|solutionrelative:soa.orderservice.implementation\\data\\orderdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B44FAF5E-0308-4D8F-BBFF-6F0B3F9ECBD5}|SOA.OrderService.Contracts\\SOA.OrderService.Contracts.csproj|d:\\desktop\\demosql2\\soa.net\\demock\\soa.orderservice.contracts\\iorderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B44FAF5E-0308-4D8F-BBFF-6F0B3F9ECBD5}|SOA.OrderService.Contracts\\SOA.OrderService.Contracts.csproj|solutionrelative:soa.orderservice.contracts\\iorderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B44FAF5E-0308-4D8F-BBFF-6F0B3F9ECBD5}|SOA.OrderService.Contracts\\SOA.OrderService.Contracts.csproj|d:\\desktop\\demosql2\\soa.net\\demock\\soa.orderservice.contracts\\models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B44FAF5E-0308-4D8F-BBFF-6F0B3F9ECBD5}|SOA.OrderService.Contracts\\SOA.OrderService.Contracts.csproj|solutionrelative:soa.orderservice.contracts\\models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A50CE324-22B1-4CD8-BFCE-378AD0DC64B9}|SOA.OrderService.API\\SOA.OrderService.API.csproj|d:\\desktop\\demosql2\\soa.net\\demock\\soa.orderservice.api\\controllers\\orderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A50CE324-22B1-4CD8-BFCE-378AD0DC64B9}|SOA.OrderService.API\\SOA.OrderService.API.csproj|solutionrelative:soa.orderservice.api\\controllers\\orderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 10,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{6324226f-61b6-4f28-92ee-18d4b5fe1e48}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "SOA.OrderService.Implementation",
+              "DocumentMoniker": "D:\\Desktop\\demosql2\\SOA.NET\\DEMOCK\\SOA.OrderService.Implementation\\SOA.OrderService.Implementation.csproj",
+              "RelativeDocumentMoniker": "SOA.OrderService.Implementation\\SOA.OrderService.Implementation.csproj",
+              "ToolTip": "D:\\Desktop\\demosql2\\SOA.NET\\DEMOCK\\SOA.OrderService.Implementation\\SOA.OrderService.Implementation.csproj",
+              "RelativeToolTip": "SOA.OrderService.Implementation\\SOA.OrderService.Implementation.csproj",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABUAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-26T03:52:09.309Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "SOA.OrderService.Contracts",
+              "DocumentMoniker": "D:\\Desktop\\demosql2\\SOA.NET\\DEMOCK\\SOA.OrderService.Contracts\\SOA.OrderService.Contracts.csproj",
+              "RelativeDocumentMoniker": "SOA.OrderService.Contracts\\SOA.OrderService.Contracts.csproj",
+              "ToolTip": "D:\\Desktop\\demosql2\\SOA.NET\\DEMOCK\\SOA.OrderService.Contracts\\SOA.OrderService.Contracts.csproj",
+              "RelativeToolTip": "SOA.OrderService.Contracts\\SOA.OrderService.Contracts.csproj",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAkAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-26T03:52:00.871Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "SOA.OrderService.API",
+              "DocumentMoniker": "D:\\Desktop\\demosql2\\SOA.NET\\DEMOCK\\SOA.OrderService.API\\SOA.OrderService.API.csproj",
+              "RelativeDocumentMoniker": "SOA.OrderService.API\\SOA.OrderService.API.csproj",
+              "ToolTip": "D:\\Desktop\\demosql2\\SOA.NET\\DEMOCK\\SOA.OrderService.API\\SOA.OrderService.API.csproj",
+              "RelativeToolTip": "SOA.OrderService.API\\SOA.OrderService.API.csproj",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABAAAAANAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-26T03:50:41.697Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\Desktop\\demosql2\\SOA.NET\\DEMOCK\\SOA.OrderService.API\\appsettings.json",
+              "RelativeDocumentMoniker": "SOA.OrderService.API\\appsettings.json",
+              "ToolTip": "D:\\Desktop\\demosql2\\SOA.NET\\DEMOCK\\SOA.OrderService.API\\appsettings.json",
+              "RelativeToolTip": "SOA.OrderService.API\\appsettings.json",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAgAAAACAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-26T03:31:13.272Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "OrdersController.cs",
+              "DocumentMoniker": "D:\\Desktop\\demosql2\\SOA.NET\\DEMOCK\\SOA.OrderService.API\\Controllers\\OrdersController.cs",
+              "RelativeDocumentMoniker": "SOA.OrderService.API\\Controllers\\OrdersController.cs",
+              "ToolTip": "D:\\Desktop\\demosql2\\SOA.NET\\DEMOCK\\SOA.OrderService.API\\Controllers\\OrdersController.cs",
+              "RelativeToolTip": "SOA.OrderService.API\\Controllers\\OrdersController.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAFIAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T03:26:07.247Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Desktop\\demosql2\\SOA.NET\\DEMOCK\\SOA.OrderService.API\\Program.cs",
+              "RelativeDocumentMoniker": "SOA.OrderService.API\\Program.cs",
+              "ToolTip": "D:\\Desktop\\demosql2\\SOA.NET\\DEMOCK\\SOA.OrderService.API\\Program.cs",
+              "RelativeToolTip": "SOA.OrderService.API\\Program.cs",
+              "ViewState": "AQIAAAcAAAAAAAAAAAAqwCAAAAAKAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T03:24:00.406Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "OrderDbContext.cs",
+              "DocumentMoniker": "D:\\Desktop\\demosql2\\SOA.NET\\DEMOCK\\SOA.OrderService.Implementation\\Data\\OrderDbContext.cs",
+              "RelativeDocumentMoniker": "SOA.OrderService.Implementation\\Data\\OrderDbContext.cs",
+              "ToolTip": "D:\\Desktop\\demosql2\\SOA.NET\\DEMOCK\\SOA.OrderService.Implementation\\Data\\OrderDbContext.cs",
+              "RelativeToolTip": "SOA.OrderService.Implementation\\Data\\OrderDbContext.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAwAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T03:21:13.685Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "IOrderService.cs",
+              "DocumentMoniker": "D:\\Desktop\\demosql2\\SOA.NET\\DEMOCK\\SOA.OrderService.Contracts\\IOrderService.cs",
+              "RelativeDocumentMoniker": "SOA.OrderService.Contracts\\IOrderService.cs",
+              "ToolTip": "D:\\Desktop\\demosql2\\SOA.NET\\DEMOCK\\SOA.OrderService.Contracts\\IOrderService.cs",
+              "RelativeToolTip": "SOA.OrderService.Contracts\\IOrderService.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA8AAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T03:20:23.129Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "OrderService.cs",
+              "DocumentMoniker": "D:\\Desktop\\demosql2\\SOA.NET\\DEMOCK\\SOA.OrderService.Implementation\\OrderService.cs",
+              "RelativeDocumentMoniker": "SOA.OrderService.Implementation\\OrderService.cs",
+              "ToolTip": "D:\\Desktop\\demosql2\\SOA.NET\\DEMOCK\\SOA.OrderService.Implementation\\OrderService.cs",
+              "RelativeToolTip": "SOA.OrderService.Implementation\\OrderService.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAEEAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T03:13:29.811Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Order.cs",
+              "DocumentMoniker": "D:\\Desktop\\demosql2\\SOA.NET\\DEMOCK\\SOA.OrderService.Contracts\\Models\\Order.cs",
+              "RelativeDocumentMoniker": "SOA.OrderService.Contracts\\Models\\Order.cs",
+              "ToolTip": "D:\\Desktop\\demosql2\\SOA.NET\\DEMOCK\\SOA.OrderService.Contracts\\Models\\Order.cs",
+              "RelativeToolTip": "SOA.OrderService.Contracts\\Models\\Order.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA0AAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T03:13:00.603Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
